@@ -115,7 +115,7 @@ dlss_frame_generation_factor = 2
 	#elsewhere. A machine that cannot run the vendor upscaler it was given
 	#lands on FSR too, so AMD and Intel get FSR either way.
 	#Allowed Values: BILINEAR, LANCZOS, METALFX, METALFX_TEMPORAL, DLSS, FSR
-	filter = "DLSS"
+	filter = "FSR"
 	#Adjust the scale each frame to hold 'target_fps'. When the frame budget
 	#is met the scale walks back up toward the preset.
 	dynamic = false

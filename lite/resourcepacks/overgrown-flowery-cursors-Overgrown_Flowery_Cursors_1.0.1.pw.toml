@@ -1,0 +1,13 @@
+name = "Overgrown Flowery Cursors 1.0.1"
+filename = "Overgrown Flowery Cursors 1.0.1.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oji9pGzH/versions/k72eD0pA/Overgrown%20Flowery%20Cursors%201.0.1.zip"
+hash-format = "sha512"
+hash = "e421eab4c1547a9b297b617e68be045f7877ca532c2cd6ec1ab6ead419d49383ea06adff9f28b4078a488af3f9283ecbd85d861ea46f354f84d8b10062b5788a"
+
+[update]
+[update.modrinth]
+mod-id = "oji9pGzH"
+version = "k72eD0pA"

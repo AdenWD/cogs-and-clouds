@@ -1,0 +1,13 @@
+name = "Overgrown Flowery GUI - CozyCraft Compats 1.12.1"
+filename = "Overgrown Flowery GUI - CozyCraft Compats 1.12.1.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XnarGKbi/versions/TcWHw9qh/Overgrown%20Flowery%20GUI%20-%20CozyCraft%20Compats%201.12.1.zip"
+hash-format = "sha512"
+hash = "72bc45c2934ec810b9958b36eba0a1b598c7f760fbc23159f2d7259312719666d2f5eb4eaebd5b9c3ba87a559b07e735f628e36b730a4f8ed3c427cb5630e047"
+
+[update]
+[update.modrinth]
+mod-id = "XnarGKbi"
+version = "TcWHw9qh"

@@ -20,10 +20,19 @@
     "com.seibel.distanthorizons.common.wrappers.gui.classicConfig.DhConfigScreen_neoforge": true,
     "net.minecraft.client.gui.screens.options.OnlineOptionsScreen": true,
     "de.maxhenkel.corpse.gui.CorpseInventoryScreen": true,
-    "net.mehvahdjukaar.polytone.content.config.ConfigScreen": true
+    "net.mehvahdjukaar.polytone.content.config.ConfigScreen": true,
+    "dev.fallingcloud.betterinventory.client.screen.ToolWheelScreen": true,
+    "dev.fallingcloud.betterinventory.client.screen.BetterInventoryScreen": true,
+    "vectorwing.farmersdelight.client.gui.CookingPotScreen": true,
+    "net.mehvahdjukaar.supplementaries.client.screens.VariableSizeContainerScreen": true
   },
   "hideBackground": {
     "top.theillusivec4.curios.client.gui.CuriosScreen": true,
-    "mezz.jei.gui.recipes.RecipesGui": true
+    "mezz.jei.gui.recipes.RecipesGui": true,
+    "dev.fallingcloud.betterinventory.client.screen.BetterInventoryScreen": true,
+    "vectorwing.farmersdelight.client.gui.CookingPotScreen": true,
+    "net.mehvahdjukaar.supplementaries.client.screens.VariableSizeContainerScreen": true,
+    "de.maxhenkel.corpse.gui.CorpseInventoryScreen": true,
+    "fuzs.easyanvils.client.gui.screens.inventory.NameTagEditScreen": true
   }
 }

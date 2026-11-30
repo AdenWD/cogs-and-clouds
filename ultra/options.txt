@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","tacz_resources","mod/punchy:resourcepacks/punchy","fabric","mod_resources","srl_cm/mc_rebalance_datapack","mod/copper_age_patch:resourcepacks/modern_copper_golem_spawn_egg","mod/copper_age_patch:resourcepacks/copper_trims","moonlight:merged_pack","file/Musgo 1.21.1 Below.zip","file/Nature X - 12.2 [1.21.1].zip","file/Patrix_1.21_32x_basic.zip","file/Patrix_1.21_32x_addon.zip","file/Patrix_1.21_32x_bonus.zip","file/Patrix_1.21_models.zip","file/Adens Items - Vanilla + Mizuno.zip","file/Universal_3D_Archery_1.21-1_1.0.zip","file/Enchanced Harness.zip","file/Enchanced Armors.zip","file/Simple Grass Flowers v2.0.0.zip","file/UltiCraft-Models3D-2.88.0.zip","file/Better Scaffolding Visibility.zip","file/Create_UI_1.21.zip","file/Farmer GUI  1.20.2+[1.7.8].zip","file/Farmer GUI - Compats \u0026 Fixes 1.3.2.zip","file/Fancy Crops v1.3.zip","file/Create_FTBQuests.zip","file/AOC Resources.zip","file/Create_Addons_Fix_v1.zip","file/Create_Style_Hopper_24_5_29.zip","file/Create Touch-Ups v1.0.zip","file/CU - 3d Wrench.zip","file/FreshAnimations_v1.10.4.zip","file/FA+All_Extensions-v1.8.1.zip","file/FA+Player-v1.1.zip","file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip","file/Enhanced Audio r7.zip","file/Enhanced Audio Ambience r2.zip","file/Adens Aeronautica Title.zip","generated/fragmentum_layer","file/FA 1.21.1 Fix.zip","file/MoveThoseHands-1.3.2.zip","mod/wilderflowers:resourcepacks/wildflowers"]
+resourcePacks:["vanilla","mod/punchy:resourcepacks/punchy","fabric","mod_resources","srl_cm/mc_rebalance_datapack","mod/copper_age_patch:resourcepacks/modern_copper_golem_spawn_egg","mod/copper_age_patch:resourcepacks/copper_trims","moonlight:merged_pack","file/Musgo 1.21.1 Below.zip","file/Nature X - 12.2 [1.21.1].zip","file/Patrix_1.21_32x_basic.zip","file/Patrix_1.21_32x_addon.zip","file/Patrix_1.21_32x_bonus.zip","file/Patrix_1.21_models.zip","file/Adens Items - Vanilla + Mizuno.zip","file/Universal_3D_Archery_1.21-1_1.0.zip","file/Enchanced Harness.zip","file/Enchanced Armors.zip","file/Simple Grass Flowers v2.0.0.zip","file/UltiCraft-Models3D-2.88.0.zip","file/Better Scaffolding Visibility.zip","file/Create_UI_1.21.zip","file/Farmer GUI  1.20.2+[1.7.8].zip","file/Farmer GUI - Compats \u0026 Fixes 1.3.2.zip","file/Fancy Crops v1.3.zip","file/Create_FTBQuests.zip","file/AOC Resources.zip","file/Create_Addons_Fix_v1.zip","file/Create_Style_Hopper_24_5_29.zip","file/Create Touch-Ups v1.0.zip","file/CU - 3d Wrench.zip","file/FreshAnimations_v1.10.4.zip","file/FA+All_Extensions-v1.8.1.zip","file/FA+Player-v1.1.zip","file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip","file/Enhanced Audio r7.zip","file/Enhanced Audio Ambience r2.zip","file/Adens Aeronautica Title.zip","generated/fragmentum_layer","file/FA 1.21.1 Fix.zip","file/MoveThoseHands-1.3.2.zip","mod/wilderflowers:resourcepacks/wildflowers"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -137,6 +137,7 @@ key_iris.keybind.wireframe:key.keyboard.unknown
 key_quark.keybind.autorun:key.keyboard.unknown
 key_quark.keybind.back:key.mouse.4
 key_quark.keybind.camera_mode:key.keyboard.f12
+key_supplementaries.keybind.quiver:key.keyboard.v
 key_quark.keybind.transfer_insert:key.keyboard.unknown
 key_quark.keybind.transfer_extract:key.keyboard.unknown
 key_quark.keybind.shift_lock:key.keyboard.unknown
@@ -158,7 +159,6 @@ key_quark.keybind.patreon_emote.dab:key.keyboard.unknown
 key_quark.keybind.patreon_emote.jet:key.keyboard.unknown
 key_quark.keybind.patreon_emote.exorcist:key.keyboard.unknown
 key_quark.keybind.patreon_emote.zombie:key.keyboard.unknown
-key_supplementaries.keybind.quiver:key.keyboard.v
 key_quark.keybind.change_hotbar:key.keyboard.z
 key_quark.keybind.sort_player:key.keyboard.unknown
 key_quark.keybind.sort_container:key.keyboard.unknown
@@ -166,7 +166,7 @@ key_quark.keybind.lock_rotation:key.keyboard.k
 key_quark.keybind.narrator_readout:key.keyboard.unknown
 key_quark.keybind.narrator_full_readout:key.keyboard.unknown
 key_quark.keybind.variant_selector:key.keyboard.r
-key_key.relativeblocks.toggle_stacking:key.keyboard.b
+key_key.relativeblocks.toggle_stacking:key.keyboard.unknown
 key_key.corpse.death_history:key.keyboard.u
 key_key.libtooltips.expand:key.keyboard.left.shift
 key_key.dynamic_fps.toggle_forced:key.keyboard.unknown
@@ -257,7 +257,7 @@ key_gui.xaero_minimap_settings:key.keyboard.y
 key_gui.xaero_minimap_server_profiles:key.keyboard.unknown
 key_gui.xaero_zoom_in:key.keyboard.unknown
 key_gui.xaero_zoom_out:key.keyboard.unknown
-key_gui.xaero_new_waypoint:key.keyboard.b
+key_gui.xaero_new_waypoint:key.keyboard.unknown
 key_gui.xaero_waypoints_key:key.keyboard.u
 key_gui.xaero_enlarge_map:key.keyboard.z
 key_gui.xaero_toggle_map:key.keyboard.unknown
@@ -330,18 +330,6 @@ key_key.ftbquests.gui_quest_panel.add_line:key.keyboard.l
 key_key.ftbquests.gui_quest_panel.add_image:key.keyboard.i
 key_key.ftbquests.gui_quest_panel.edit_quest_props:key.keyboard.q
 key_key.kubejs.kubedex:key.keyboard.k
-key_key.tacz.unload.desc:key.keyboard.r:ALT
-key_key.tacz.aim.desc:key.mouse.right
-key_key.tacz.crawl.desc:key.keyboard.c
-key_key.tacz.reload.desc:key.keyboard.r
-key_key.tacz.inspect.desc:key.keyboard.h
-key_key.tacz.fire_select.desc:key.keyboard.g
-key_key.tacz.melee.desc:key.keyboard.v
-key_key.tacz.zoom.desc:key.keyboard.v
-key_key.tacz.interact.desc:key.keyboard.o
-key_key.tacz.refit.desc:key.keyboard.z
-key_key.tacz.open_config.desc:key.keyboard.t:ALT
-key_key.tacz.shoot.desc:key.mouse.left
 key_key.pingwheel.ping_location:key.mouse.5
 key_key.pingwheel.open_settings:key.keyboard.unknown
 key_net.clayborn.accurateblockplacement.togglevanillaplacement:key.keyboard.unknown
@@ -400,6 +388,7 @@ key_key.thaumaturge.thaumonomicon:key.keyboard.n
 key_key.thaumaturge.change_focus:key.keyboard.f
 key_key.thaumaturge.toggle_hover:key.keyboard.h
 key_key.thaumaturge.misc_toggle:key.keyboard.g
+key_key.arcon.rotate_platform:key.keyboard.r
 key_key.aeroworks.joystick.free_camera:key.keyboard.left.shift
 key_key.gadgetsngizmos.camera.exit:key.keyboard.left.control
 key_key.gadgetsngizmos.camera.flashlight:key.keyboard.unknown

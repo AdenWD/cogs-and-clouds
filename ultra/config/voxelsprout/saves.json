@@ -20,12 +20,17 @@
     }
   },
   "New World (1)": {
-    "last": "sp:New World (1)",
+    "last": "sp:New World (1):81e6ca21",
     "saves": {
       "sp:New World (1)": {
         "id": "9184e126-8dde-4164-b673-75a754d985dc",
         "seed": -6014965553090381346,
         "firstSeen": 1793939802
+      },
+      "sp:New World (1):81e6ca21": {
+        "id": "81e6ca21-657d-47ea-b025-f7dbf97cb44d",
+        "seed": -2085354387437034253,
+        "firstSeen": 1795906099
       }
     }
   },
@@ -56,6 +61,46 @@
         "id": "4c6abf5b-870b-46ce-92fd-b967a1f0f663",
         "seed": 6847333071865564105,
         "firstSeen": 1795596137
+      }
+    }
+  },
+  "Cub Craft (visited)": {
+    "last": "sp:Cub Craft (visited)",
+    "saves": {
+      "sp:Cub Craft (visited)": {
+        "id": "fe8f27a8-66b9-4ac7-95dc-4763abde077b",
+        "seed": 6671151353872608592,
+        "firstSeen": 1795849459
+      }
+    }
+  },
+  "Copperhaven_Airship_Port": {
+    "last": "sp:Copperhaven_Airship_Port",
+    "saves": {
+      "sp:Copperhaven_Airship_Port": {
+        "id": "fe8f27a8-66b9-4ac7-95dc-4763abde077b",
+        "seed": 6671151353872608592,
+        "firstSeen": 1795856323
+      }
+    }
+  },
+  "Copperhaven_Detailed_World": {
+    "last": "sp:Copperhaven_Detailed_World",
+    "saves": {
+      "sp:Copperhaven_Detailed_World": {
+        "id": "fe8f27a8-66b9-4ac7-95dc-4763abde077b",
+        "seed": 6671151353872608592,
+        "firstSeen": 1795905944
+      }
+    }
+  },
+  "Cub Craft - Retaining Wall Only": {
+    "last": "sp:Cub Craft - Retaining Wall Only",
+    "saves": {
+      "sp:Cub Craft - Retaining Wall Only": {
+        "id": "a2a3b894-6503-4f10-9fd8-2a36e6b93b69",
+        "seed": 6671151353872608592,
+        "firstSeen": 1795907285
       }
     }
   }

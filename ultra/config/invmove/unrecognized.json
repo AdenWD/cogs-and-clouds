@@ -84,7 +84,13 @@
     "com.simibubi.create.content.schematics.client.SchematicEditScreen": true,
     "com.studiousgoose.keybinds.client.BindingEditorScreen": true,
     "net.magister.bookofdragons.client.gui.book.BookOfDragonsScreen": true,
-    "com.simibubi.create.content.logistics.filter.FilterScreen": true
+    "com.simibubi.create.content.logistics.filter.FilterScreen": true,
+    "com.enxv.aeronauticsstructuretool.client.screen.ToolModeScreen": true,
+    "com.forsteri.createendertransmission.transmitUtil.TransmitterScreen": true,
+    "betteradvancements.common.gui.BetterAdvancementsScreen": true,
+    "org.violetmoon.quark.addons.oddities.client.screen.CrateScreen": true,
+    "net.magister.bookofdragons.inventory.DragonInventoryScreen": true,
+    "com.leclowndu93150.thaumaturge.client.screen.research.ThaumonomiconBrowserScreen": true
   },
   "hideBackground": {
     "top.theillusivec4.curios.client.gui.CuriosScreen": true,
@@ -105,6 +111,10 @@
     "com.simibubi.create.content.trains.station.StationScreen": true,
     "com.simibubi.create.content.trains.station.AssemblyScreen": true,
     "xaero.pac.client.gui.MainMenu": true,
-    "com.simibubi.create.content.schematics.client.SchematicEditScreen": true
+    "com.simibubi.create.content.schematics.client.SchematicEditScreen": true,
+    "com.enxv.aeronauticsstructuretool.client.screen.ToolModeScreen": true,
+    "com.enxv.aeronauticsstructuretool.client.screen.SaveNameScreen": true,
+    "com.forsteri.createendertransmission.transmitUtil.TransmitterScreen": true,
+    "com.leclowndu93150.thaumaturge.client.screen.research.ThaumonomiconBrowserScreen": true
   }
 }

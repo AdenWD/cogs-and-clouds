@@ -427,6 +427,13 @@
   "size": 565897
  },
  {
+  "dst": "_files/9629dcc01c-cubcraft_checklist-1.0.0.jar",
+  "variant": "Ultra",
+  "src": "mods/cubcraft_checklist-1.0.0.jar",
+  "sha256": "c060c2f827a2d2e79a3be2d9a0c053f6f24a9fac5b4c4a52f054214d2fd5edc8",
+  "size": 4544
+ },
+ {
   "dst": "_files/9648ad5efe-Bliss_v2.1.2__Chocapic13_Shaders_edit_Clrwl_1.0.5.zip",
   "variant": "Ultra",
   "src": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit) + Clrwl_1.0.5.zip",
@@ -530,6 +537,13 @@
   "src": "resourcepacks/NoBushyLeaves.zip",
   "sha256": "fb0ac2ffd9b8d5909764b3b57b7a567b24e030b9483d1a5d71c1f0ab41e31268",
   "size": 16389
+ },
+ {
+  "dst": "_files/c5be22c923-Henry_s_Pots_and_Plants.zip",
+  "variant": "Lite",
+  "src": "resourcepacks/Henry's Pots and Plants.zip",
+  "sha256": "05ca3c101404c600c6c14a7ff137d631da075011ea2bfcf07093aced7af04584",
+  "size": 1246785
  },
  {
   "dst": "_files/c8cd9d1fd4-cbcmodernwarfare-0.0.6v_mc.1.21.1-neoforge.jar",

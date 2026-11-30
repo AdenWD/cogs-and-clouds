@@ -1,0 +1,8 @@
+name = "Henry's Pots and Plants"
+filename = "Henry's Pots and Plants.zip"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/AdenWD/cogs-and-clouds/main/_files/c5be22c923-Henry_s_Pots_and_Plants.zip"
+hash-format = "sha256"
+hash = "05ca3c101404c600c6c14a7ff137d631da075011ea2bfcf07093aced7af04584"
