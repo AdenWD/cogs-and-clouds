@@ -2521,8 +2521,16 @@ file = "config/visualworkbench-common.toml"
 hash = "118dee28250b68612c3e4b4913a11f39a55ddf56be30b4eee6306bcf4d27713c"
 
 [[files]]
+file = "config/voxy-config.json"
+hash = "22807f2db7db584f35af3b42ac1afb3607ad05d3950e36c4b96bdb5be3cc6c6c"
+
+[[files]]
 file = "config/vsfluidlink-server.toml"
 hash = "6a67477d6dc5387fe59ae29471b8ae046d364d918fd3be4ae1d4b9d335a896d0"
+
+[[files]]
+file = "config/vss-client-config.yaml"
+hash = "e023d6b3f3b496f16e8cf3967a0958e568bb65008df93258129a233eab04a77c"
 
 [[files]]
 file = "config/watut-client.toml"
@@ -4189,6 +4197,11 @@ hash = "451e065195df47770eea666c9afdc757c60de13676675c45862efb4ca8b3a41f"
 metafile = true
 
 [[files]]
+file = "mods/roxy.pw.toml"
+hash = "91e6d88a4b86882422773002e8a2a69c808233af45776c0b96b353e418743bab"
+metafile = true
+
+[[files]]
 file = "mods/rpl.pw.toml"
 hash = "8536e55599bc1b8cc7f70e6cad1cc7b4d60944f328161f91dcc482fd872ec16f"
 metafile = true
@@ -4444,6 +4457,16 @@ hash = "ffdb651a85464a4cf37bc5d7de9fd4b186bda8b1d7166070163dad749d3cee39"
 metafile = true
 
 [[files]]
+file = "mods/voxy-0.2.16-beta_1.21.11.pw.toml"
+hash = "26ff6f81f8e87349454bb4c694ac1e803f23124daf84560dac6ec5e92060c2df"
+metafile = true
+
+[[files]]
+file = "mods/voxy-server-side.pw.toml"
+hash = "f547530fafa28280dd682025b4a083ea45d6dcdf5837ae654b6a7731809582e8"
+metafile = true
+
+[[files]]
 file = "mods/vs-hose-connectors.pw.toml"
 hash = "fe6b672cf59dddb877483305678835a516e8580052b9bf99bb00f62c9d40846f"
 metafile = true
@@ -4521,6 +4544,7 @@ metafile = true
 [[files]]
 file = "options.txt"
 hash = "c9eb695f288ab4a59e9cdd1812c93c47727828f6a9c1ca670d847390d729f912"
+preserve = true
 
 [[files]]
 file = "resourcepacks/AOC_Resources.pw.toml"

@@ -8,7 +8,7 @@
   "statusColorWrongBlock": 13782092,
   "statusColorExtra": 11554016,
   "nextBlockColor": -1,
-  "buildAssist": false,
+  "buildAssist": true,
   "assistAutoRotate": true,
   "assistWriteSigns": true,
   "assistLockCrafterSlots": true,

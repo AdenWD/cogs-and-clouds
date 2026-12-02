@@ -1,2 +1,0 @@
-#Mon Nov 30 01:54:36 PST 2026
-SHADOW_ENTITY=false
