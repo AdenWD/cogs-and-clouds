@@ -4536,7 +4536,6 @@ metafile = true
 [[files]]
 file = "options.txt"
 hash = "c9eb695f288ab4a59e9cdd1812c93c47727828f6a9c1ca670d847390d729f912"
-preserve = true
 
 [[files]]
 file = "resourcepacks/AOC_Resources.pw.toml"
