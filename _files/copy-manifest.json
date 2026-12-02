@@ -532,6 +532,13 @@
   "size": 141597
  },
  {
+  "dst": "_files/c15ea92816-cubcraft_macfauna-1.0.0.jar",
+  "variant": "Lite",
+  "src": "mods/cubcraft_macfauna-1.0.0.jar",
+  "sha256": "8c9d4f0f90f1044b969b3e501737e00bc20f00f2c2a0917761b164a8652dbf64",
+  "size": 2805
+ },
+ {
   "dst": "_files/c2d6ce7148-NoBushyLeaves.zip",
   "variant": "Lite",
   "src": "resourcepacks/NoBushyLeaves.zip",

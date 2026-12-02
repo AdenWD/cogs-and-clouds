@@ -3449,6 +3449,11 @@ hash = "5848615402a1443950609070f8d6a4230b3c5f3d28767268aa0d121620e359e6"
 metafile = true
 
 [[files]]
+file = "mods/cubcraft_macfauna-1.0.0.pw.toml"
+hash = "11af5867adb99ff8571da2424595430578e43548d4ad0d4ebc779a62e617ac96"
+metafile = true
+
+[[files]]
 file = "mods/cubes-without-borders.pw.toml"
 hash = "fbaf74e9a49f802197fb05a5702a4314ce4c254d321b2c57a5e8a7d69467be67"
 metafile = true
