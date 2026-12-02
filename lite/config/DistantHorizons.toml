@@ -1,0 +1,17 @@
+# Cogs & Clouds Lite defaults (laptop/MacBook friendly). Change in game: Options > Distant Horizons.
+[client]
+	quickEnableRendering = true
+	quickLodChunkRenderDistance = 128
+	qualityPresetSetting = "LOW"
+	threadPresetSetting = "LOW_IMPACT"
+
+	[client.advanced]
+
+		[client.advanced.graphics]
+
+			[client.advanced.graphics.quality]
+				lodChunkRenderDistanceRadius = 128
+
+		[client.advanced.autoUpdater]
+			enableAutoUpdater = false
+			enableSilentUpdates = false

@@ -33,6 +33,11 @@ file = "config/CoroUtil/General.toml"
 hash = "6d46bdc090d4bb9bdfb660be4ca94075dc08e09d5fed84108eba92a422a23c49"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "c5ad8b0efbf6a8e9bdded8ec7c382330f8a833e7da483cfe36fcaa8999ed8e00"
+preserve = true
+
+[[files]]
 file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
@@ -2523,6 +2528,7 @@ hash = "118dee28250b68612c3e4b4913a11f39a55ddf56be30b4eee6306bcf4d27713c"
 [[files]]
 file = "config/voxy-config.json"
 hash = "22807f2db7db584f35af3b42ac1afb3607ad05d3950e36c4b96bdb5be3cc6c6c"
+preserve = true
 
 [[files]]
 file = "config/vsfluidlink-server.toml"
@@ -3507,6 +3513,11 @@ hash = "a95886ddad426ef7893fa8c3c852e11bb8a45e1e29e1b43d2ca5beff576ce6b5"
 metafile = true
 
 [[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "3e9a982074112c3e2cc0f0d827eb425cd75204eb5ee53f898c46baaa9e90d9cd"
+metafile = true
+
+[[files]]
 file = "mods/dragon-movement-fix.pw.toml"
 hash = "46ed3f8e84528541fe473d8c3ac6730bc92ae6428c54c59679f0284209b6ee44"
 metafile = true
@@ -4197,11 +4208,6 @@ hash = "451e065195df47770eea666c9afdc757c60de13676675c45862efb4ca8b3a41f"
 metafile = true
 
 [[files]]
-file = "mods/roxy.pw.toml"
-hash = "91e6d88a4b86882422773002e8a2a69c808233af45776c0b96b353e418743bab"
-metafile = true
-
-[[files]]
 file = "mods/rpl.pw.toml"
 hash = "8536e55599bc1b8cc7f70e6cad1cc7b4d60944f328161f91dcc482fd872ec16f"
 metafile = true
@@ -4454,11 +4460,6 @@ metafile = true
 [[files]]
 file = "mods/volume-fix.pw.toml"
 hash = "ffdb651a85464a4cf37bc5d7de9fd4b186bda8b1d7166070163dad749d3cee39"
-metafile = true
-
-[[files]]
-file = "mods/voxy-0.2.16-beta_1.21.11.pw.toml"
-hash = "26ff6f81f8e87349454bb4c694ac1e803f23124daf84560dac6ec5e92060c2df"
 metafile = true
 
 [[files]]
