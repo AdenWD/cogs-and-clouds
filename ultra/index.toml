@@ -1190,7 +1190,7 @@ hash = "1bc0378dfeae3168554d69d6d89886bb72e812e0f93fb9984af90b02f99df150"
 
 [[files]]
 file = "config/create_aeronautics_toolgun-client.properties"
-hash = "3f26401c312dcf047c04c3cc99955ebb1f86fb06f8c045351e39e1c4853881a6"
+hash = "9fdacfc4f9f81784a7624c7c9f32110acb2147318c0eb29e867ecb9c8aaa27e1"
 
 [[files]]
 file = "config/create_aeronautics_toolgun-container.toml"
@@ -1671,7 +1671,7 @@ hash = "1b7e66e9ffe6e805f1e5a40069b874e15fcf51a9e6f73e678ca9074cd3bd7253"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "606b327b9b7428bfee73f1607401aae70f7b4d0d1ae6a7bc3c1a42d8f3652c30"
+hash = "01c8f2eae1c1d4c2b2c86630de99188e01c1ab6991bff2af35cc1f2c859ab609"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
@@ -2239,7 +2239,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "fe495c9c3537f3cb4687f7df5c16f23099396862f81febc902589e286d7f6cce"
+hash = "0fa34c26186289af78b15e0248cb32ad98884127f21681afdf4b9ea65d676840"
 preserve = true
 
 [[files]]
@@ -2621,7 +2621,7 @@ hash = "fab13847ea71c596e329391bccb48f31695cf589e78b6d77a6410d1b5bbf1d9e"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "341301c17df538070fcf152780b5b872defdaee79bd24e6650466d31ba871c79"
+hash = "984930093c3987d581ebe704f06bdaa55669bade93d21340814fa3fd3d1a0d79"
 
 [[files]]
 file = "config/particle_core_config.toml"
@@ -3403,7 +3403,7 @@ hash = "31e78df15ea394de05862d3b24c5031ea3eddf102cd117834f62acd3491314e6"
 
 [[files]]
 file = "config/voxelsprout/report.json"
-hash = "52b8eb53076f1c6b28ba806e8fc82677a6e9cbbd4dfc519ce0d1ed130810563e"
+hash = "0a41d99f6ce3e4b60ac4be37a1431062844282859d124987450ba54df8154ab6"
 
 [[files]]
 file = "config/voxelsprout/saves.json"
@@ -4036,7 +4036,7 @@ hash = "9757a6208de6780c7d86d61a75e997848a30a7e759f5e2f3e29d08ab7aa6383f"
 
 [[files]]
 file = "config/worldedit/worldedit.properties"
-hash = "824a194d2e64fe5d6fe1bae8017aa920c66f957fb75089a888a8b558471002eb"
+hash = "a080e940591b68165bfb723a2f266cfcf1a1ba00c8fd1284e553720126006b87"
 
 [[files]]
 file = "config/worldeditcui.config.json"
@@ -4163,6 +4163,10 @@ file = "enxv_aeronautics_structures/aurora_v1.excraft"
 hash = "2022084c76582550c0e7a9d9ff17aee8242a4693050c850c84b850a890e767f9"
 
 [[files]]
+file = "enxv_aeronautics_structures/crab_walker_long.excraft"
+hash = "54c968a3a41a2dd9a55ba5605059f5485aa4373ea0fd06b7b8c03c5532e8822e"
+
+[[files]]
 file = "enxv_aeronautics_structures/crab_walker_v1.excraft"
 hash = "a2b02939c83f54be49b6339e108016a4243772f66a7702d609447e1a02a2a33a"
 
@@ -4172,7 +4176,7 @@ hash = "a40c6a8c2ee8d5f66840064a474b97d7fc11735637a40c653d0f6bbf66f3d433"
 
 [[files]]
 file = "fancymenu_data/last_world.fmdata"
-hash = "8d525e04d862739795779f85da95fedc7a0eecaf048804db952a087f763736c2"
+hash = "18543e42092378278edfaa3b9a8d7c13b4438a998cc6d79bd7bee866490d0d69"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -8120,8 +8124,20 @@ file = "schematics/transformer_substation_400kv_20kv.nbt"
 hash = "51ec319e54931601843c25171ec3e18f62821799c0b13c39103c04c99aa892f3"
 
 [[files]]
+file = "schematics/uploaded/CaptainKrunkle/avengers_helicarrier_smokeyblade.nbt"
+hash = "b7160754bfbaf2a9101b8b3168c80b6524f3529f4ec2accf42edcd9c9cb580e3"
+
+[[files]]
 file = "schematics/uploaded/CaptainKrunkle/cale_s_che.nbt"
 hash = "13dd4607959517b05d4313612779780f03cdc191f2755da137b69ab9553de255"
+
+[[files]]
+file = "schematics/uploaded/CaptainKrunkle/cloud.nbt"
+hash = "692a0d1f90390a6cf238200274034ef4a9a2f6765d180ac0e6b91bbcc1f3a328"
+
+[[files]]
+file = "schematics/uploaded/CaptainKrunkle/cloud_cogs.nbt"
+hash = "df278df7090045761a0688cd61fd8da01054c658c2fc0b9f2399e0c0718052a0"
 
 [[files]]
 file = "schematics/uploaded/CaptainKrunkle/grandquartier_debutindu.nbt"
@@ -8197,7 +8213,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/f-BSL_v10.1.8_Clrwl_1.0.5.zip.pw.toml"
-hash = "d2e9f2ef96989a5bf9d145beb01b594c3d93e3e1437c18335e425fea46be8ff4"
+hash = "d56315d7f7b6d99e4d215a13f8c38d9dc8f3ae033303f66412194b757c425b5f"
 metafile = true
 preserve = true
 

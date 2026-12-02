@@ -4520,7 +4520,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "a414488f69a066040c28673cb75b3814aedb5ba4e17319a37ce18afd432b25b1"
+hash = "c9eb695f288ab4a59e9cdd1812c93c47727828f6a9c1ca670d847390d729f912"
 
 [[files]]
 file = "resourcepacks/AOC_Resources.pw.toml"
@@ -4615,6 +4615,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/fresh-animations-FreshAnimations_v1.10.4.pw.toml"
 hash = "ca2dac77d4803996bcef1888ed096d52c1a13218eeb0580dcb7b277b4ef9b5f2"
+metafile = true
+
+[[files]]
+file = "resourcepacks/jicklus-JICKLUS.pw.toml"
+hash = "049c7bd0e57a793e459cba287ef968f75087c693f878efca265ddf439f4aeef5"
 metafile = true
 
 [[files]]
@@ -6329,6 +6334,7 @@ preserve = true
 [[files]]
 file = "shaderpacks/MakeUp-UltraFast-9.6a.zip.txt"
 hash = "ac1ad15561944535a027b0db978476230df038e3a53649ed0268604b2e1f13df"
+preserve = true
 
 [[files]]
 file = "shaderpacks/bsl-shaders-BSL_v10.1.8.pw.toml"
