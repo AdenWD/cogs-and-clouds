@@ -1,12 +1,12 @@
 name = "Cogs & Clouds - Lite"
 author = "Aden"
-version = "1.0.30"
+version = "1.0.31"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "1e44355a634ff405cd258a7e61afbf4232786840e530130aea90a8e85cd78a65"
+hash = "d081ed607d8cb95d9b1dbfa9d122aa3714d081f01f0ce4277064bee49c4a4cf7"
 
 [versions]
 minecraft = "1.21.1"

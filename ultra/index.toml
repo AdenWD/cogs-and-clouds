@@ -4341,6 +4341,11 @@ hash = "702de3dbaf2d26330a83a6a07f30bf8917069e0b6aec67a79f475d768055a3ba"
 metafile = true
 
 [[files]]
+file = "mods/MetalUpscaler-neoforge-0.5.0_mc1.21.1.pw.toml"
+hash = "430918dc470f94ec69c1f6cc504de56ab6841e1e4438af5544f05609a7203e2b"
+metafile = true
+
+[[files]]
 file = "mods/Quark-4.1-488.pw.toml"
 hash = "cc9652bb542cfb43606be17b980541bcf2cd7852a13ae0348ed754d24d490e29"
 metafile = true
@@ -5858,11 +5863,6 @@ metafile = true
 [[files]]
 file = "mods/reliable-remover.pw.toml"
 hash = "bb60f53b7b1991ef341c57e2332719e1cebc86d72f17d635f1477a3b4b6c9ae1"
-metafile = true
-
-[[files]]
-file = "mods/renderscale.pw.toml"
-hash = "bf1b1f9f080fc0e69e9d316382569bc695cf3c796c4435c61b7651fb7155d93e"
 metafile = true
 
 [[files]]

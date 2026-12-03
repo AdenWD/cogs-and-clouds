@@ -196,6 +196,13 @@
   "size": 255737
  },
  {
+  "dst": "_files/4e1b5843b4-MetalUpscaler-neoforge-0.5.0_mc1.21.1.jar",
+  "variant": "Ultra",
+  "src": "mods/MetalUpscaler-neoforge-0.5.0+mc1.21.1.jar",
+  "sha256": "30168fb9ca7b303504c1b61fbf84a16648cfed6896f76144c46e46ad0bf0564e",
+  "size": 35218210
+ },
+ {
   "dst": "_files/4edd583ea1-betterinventory-neoforge-1.21.1-2.0.2.jar",
   "variant": "Ultra",
   "src": "mods/betterinventory-neoforge-1.21.1-2.0.2.jar",

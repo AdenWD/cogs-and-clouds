@@ -1,7 +1,7 @@
-# Cogs & Clouds Lite defaults (laptop/MacBook friendly). Change in game: Options > Distant Horizons.
+# Cogs & Clouds Lite defaults (laptop/MacBook friendly). DH is OFF by default: turn it on in Options > Distant Horizons (Enable Rendering).
 # DH reads the individual values below (the preset names alone don't apply them).
 [client]
-	quickEnableRendering = true
+	quickEnableRendering = false
 	quickLodChunkRenderDistance = 128
 	qualityPresetSetting = "LOW"
 	threadPresetSetting = "LOW_IMPACT"
