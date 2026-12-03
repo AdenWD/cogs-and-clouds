@@ -1,4 +1,5 @@
 # Cogs & Clouds Lite defaults (laptop/MacBook friendly). Change in game: Options > Distant Horizons.
+# DH reads the individual values below (the preset names alone don't apply them).
 [client]
 	quickEnableRendering = true
 	quickLodChunkRenderDistance = 128
@@ -8,15 +9,30 @@
 	[client.advanced]
 
 		[client.advanced.graphics]
+			enableSsao = false
+			enableAntiAliasing = false
 
 			[client.advanced.graphics.quality]
 				lodChunkRenderDistanceRadius = 128
+				horizontalQuality = "LOW"
+				maxHorizontalResolution = "FOUR_BLOCKS"
+				verticalQuality = "LOW"
+				increaseQualityWhenZoomedIn = false
+				transparency = "DISABLED"
+				lodBiomeBlending = 0
+
+			[client.advanced.graphics.genericRendering]
+				enableCloudRendering = false
 
 		[client.advanced.autoUpdater]
 			enableAutoUpdater = false
 			enableSilentUpdates = false
 
 [common]
+
+	[common.multiThreading]
+		numberOfThreads = 2
+		threadRunTimeRatio = "0.5"
 
 	[common.logging]
 

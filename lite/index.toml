@@ -34,8 +34,7 @@ hash = "6d46bdc090d4bb9bdfb660be4ca94075dc08e09d5fed84108eba92a422a23c49"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "fd4ce27b224c86b43301ade9a61200d121d051582901b3a0d8f1a7757c1dde80"
-preserve = true
+hash = "85db841f0543ccba0f4d90b5c0cf058da3f96af3812e3bb2175518b8c35d5604"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
