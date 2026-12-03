@@ -1,0 +1,8 @@
+name = "libSuperResolutionXeSS+win64+release"
+filename = "libSuperResolutionXeSS+win64+release.dll"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/AdenWD/cogs-and-clouds/main/_files/6d71419bbf-libSuperResolutionXeSS_win64_release.dll"
+hash-format = "sha256"
+hash = "6d71419bbffb408e2e9a14627b8c3ae221c83a0068f8c1d16c82bf197150d4fc"

@@ -90,7 +90,8 @@
     "betteradvancements.common.gui.BetterAdvancementsScreen": true,
     "org.violetmoon.quark.addons.oddities.client.screen.CrateScreen": true,
     "net.magister.bookofdragons.inventory.DragonInventoryScreen": true,
-    "com.leclowndu93150.thaumaturge.client.screen.research.ThaumonomiconBrowserScreen": true
+    "com.leclowndu93150.thaumaturge.client.screen.research.ThaumonomiconBrowserScreen": true,
+    "io.homo.superresolution.common.gui.MaterialConfigScreen": true
   },
   "hideBackground": {
     "top.theillusivec4.curios.client.gui.CuriosScreen": true,

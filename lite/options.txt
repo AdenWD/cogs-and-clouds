@@ -16,12 +16,12 @@ fullscreen:true
 gamma:0.5
 graphicsMode:1
 guiScale:3
-maxFps:60
+maxFps:260
 mipmapLevels:4
 narrator:0
 particles:1
 reducedDebugInfo:false
-renderClouds:"fast"
+renderClouds:"false"
 renderDistance:8
 simulationDistance:5
 screenEffectScale:1.0
@@ -48,8 +48,8 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","fabric","mod_resources","srl_cm/mc_rebalance_datapack","mod/copper_age_patch:resourcepacks/modern_copper_golem_spawn_egg","mod/copper_age_patch:resourcepacks/copper_trims","moonlight:merged_pack","vanillabackport:freshly_animated","mod/createfood:resourcepacks/minecraft_overrides","mod/createfood:resourcepacks/create_overrides","mod/createfood:resourcepacks/farmersdelight_overrides","mod/createfood:resourcepacks/culturaldelights_overrides","mod/createfood:resourcepacks/farmersrespite_overrides","mod/createfood:resourcepacks/rusticdelight_overrides","mod/createfood:resourcepacks/expandeddelight_overrides","mod/createfood:resourcepacks/ends_delight_overrides","mod/createfood:resourcepacks/ubesdelight_overrides","mod/createfood:resourcepacks/endersdelight_overrides","mod/createfood:resourcepacks/brewinandchewin_overrides","mod/createfood:resourcepacks/create_bic_bit_overrides","mod/createfood:resourcepacks/create_confectionery_overrides","mod/createfood:resourcepacks/displaydelight_overrides","mod/createfood:resourcepacks/frightsdelight_overrides","mod/createfood:resourcepacks/fruitsdelight_overrides","mod/createfood:resourcepacks/hearthandharvest_overrides","mod/createfood:resourcepacks/kaleidoscope_cookery_overrides","mod/createfood:resourcepacks/moredelight_overrides","mod/createfood:resourcepacks/mynethersdelight_overrides","mod/createfood:resourcepacks/ratatouille_fried_delights_overrides","mod/createfood:resourcepacks/veggiesdelight_overrides","file/JICKLUS.zip","file/Henry's Pots and Plants.zip","file/Fancy Crops v1.3.zip","file/Better Scaffolding Visibility.zip","file/Create_UI_1.21.zip","file/Create_FTBQuests.zip","file/AOC Resources.zip","file/Create_Addons_Fix_v1.zip","file/Create_Style_Hopper_24_5_29.zip","file/Create Touch-Ups v1.0.zip","file/CU - 3d Wrench.zip","generated/fragmentum_layer","file/FreshAnimations_v1.10.4.zip","file/FA 1.21.1 Fix.zip","file/Overgrown Flowery GUI.zip","file/Overgrown Flowery GUI - CozyCraft Compats 1.12.1.zip","file/Extra Flowery GUI.zip","file/Overgrown Flowery GUI - Sunshine Hunger.zip","file/Overgrown Flowery Hotbar.zip","file/Adens Aeronautica Title.zip"]
-incompatibleResourcePacks:["file/Henry's Pots and Plants.zip"]
+resourcePacks:["vanilla","fabric","mod_resources","srl_cm/mc_rebalance_datapack","mod/copper_age_patch:resourcepacks/modern_copper_golem_spawn_egg","mod/copper_age_patch:resourcepacks/copper_trims","moonlight:merged_pack","vanillabackport:freshly_animated","mod/createfood:resourcepacks/minecraft_overrides","mod/createfood:resourcepacks/create_overrides","mod/createfood:resourcepacks/farmersdelight_overrides","mod/createfood:resourcepacks/culturaldelights_overrides","mod/createfood:resourcepacks/farmersrespite_overrides","mod/createfood:resourcepacks/rusticdelight_overrides","mod/createfood:resourcepacks/expandeddelight_overrides","mod/createfood:resourcepacks/ends_delight_overrides","mod/createfood:resourcepacks/ubesdelight_overrides","mod/createfood:resourcepacks/endersdelight_overrides","mod/createfood:resourcepacks/brewinandchewin_overrides","mod/createfood:resourcepacks/create_bic_bit_overrides","mod/createfood:resourcepacks/create_confectionery_overrides","mod/createfood:resourcepacks/displaydelight_overrides","mod/createfood:resourcepacks/frightsdelight_overrides","mod/createfood:resourcepacks/fruitsdelight_overrides","mod/createfood:resourcepacks/hearthandharvest_overrides","mod/createfood:resourcepacks/kaleidoscope_cookery_overrides","mod/createfood:resourcepacks/moredelight_overrides","mod/createfood:resourcepacks/mynethersdelight_overrides","mod/createfood:resourcepacks/ratatouille_fried_delights_overrides","mod/createfood:resourcepacks/veggiesdelight_overrides","file/JICKLUS.zip","file/Autumnpack 3.0 1.21.1.zip","file/Fancy Crops v1.3.zip","file/Better Scaffolding Visibility.zip","file/Create_UI_1.21.zip","file/Create_FTBQuests.zip","file/AOC Resources.zip","file/Create_Addons_Fix_v1.zip","file/Create_Style_Hopper_24_5_29.zip","file/Create Touch-Ups v1.0.zip","file/CU - 3d Wrench.zip","generated/fragmentum_layer","file/FreshAnimations_v1.10.4.zip","file/FA 1.21.1 Fix.zip","file/Henry\u0027s Pots and Plants.zip","file/Overgrown Flowery GUI.zip","file/Overgrown Flowery GUI - CozyCraft Compats 1.12.1.zip","file/Extra Flowery GUI.zip","file/Overgrown Flowery GUI - Sunshine Hunger.zip","mod/wilderflowers:resourcepacks/wildflowers","file/Overgrown Flowery Hotbar.zip","bookofdragons_genetics_core","file/Adens Aeronautica Title.zip"]
+incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
 chatVisibility:0
@@ -180,6 +180,7 @@ key_placebo.toggleTrails:key.keyboard.keypad.9
 key_placebo.toggleWings:key.keyboard.keypad.8
 key_key.spyglass-improvements.use:key.keyboard.c
 key_key.hypertube.tube_escape:key.keyboard.left.shift
+key_key.renderscale.options:key.keyboard.o
 key_keyinfo.copycats.fill_copycat:key.keyboard.left.alt
 key_key.toastcontrol.clear:key.keyboard.j
 key_create_radar.key.binocular.use:key.keyboard.v
@@ -425,22 +426,3 @@ modelPart_right_sleeve:true
 modelPart_left_pants_leg:true
 modelPart_right_pants_leg:true
 modelPart_hat:true
-key_key.jei.showBookmarkTooltipFeatures:key.keyboard.left.control
-key_key.immersive_aircraft.fallback_control_left:key.keyboard.unknown
-key_key.immersive_aircraft.fallback_control_right:key.keyboard.unknown
-key_key.immersive_aircraft.fallback_control_forward:key.keyboard.unknown
-key_key.immersive_aircraft.fallback_control_backward:key.keyboard.unknown
-key_key.immersive_aircraft.fallback_control_up:key.keyboard.unknown
-key_key.immersive_aircraft.fallback_control_down:key.keyboard.unknown
-key_key.immersive_aircraft.fallback_control_pull:key.keyboard.unknown
-key_key.immersive_aircraft.fallback_control_push:key.keyboard.unknown
-key_key.immersive_aircraft.fallback_use:key.keyboard.unknown
-key_key.immersive_aircraft.dismount:key.keyboard.r
-key_key.immersive_aircraft.boost:key.keyboard.n
-key_key.backpacked.open_backpack:key.keyboard.b
-key_key.backpacked.open_management:key.keyboard.v
-key_powergrid.keyinfo.rotate_component:key.keyboard.r
-key_powergrid.keyinfo.place_trace:key.keyboard.t
-key_powergrid.keyinfo.delete_area:key.keyboard.d
-key_powergrid.keyinfo.pick_component:key.keyboard.s
-key_powergrid.keyinfo.switch_layer:key.keyboard.x

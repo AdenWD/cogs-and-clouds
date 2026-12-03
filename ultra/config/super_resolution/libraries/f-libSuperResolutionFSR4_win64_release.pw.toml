@@ -1,0 +1,8 @@
+name = "libSuperResolutionFSR4+win64+release"
+filename = "libSuperResolutionFSR4+win64+release.dll"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/AdenWD/cogs-and-clouds/main/_files/216d7d5cf3-libSuperResolutionFSR4_win64_release.dll"
+hash-format = "sha256"
+hash = "216d7d5cf368e728b97f866e4c1cd649ee1b02b7d69db511f38a4bc645629437"

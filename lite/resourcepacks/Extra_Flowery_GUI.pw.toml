@@ -1,0 +1,8 @@
+name = "Extra Flowery GUI"
+filename = "Extra Flowery GUI.zip"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/AdenWD/cogs-and-clouds/main/_files/56daed521c-Extra_Flowery_GUI.zip"
+hash-format = "sha256"
+hash = "7c0b8100467325a3bbd6b619610866c44ebcbf36fbd9a84c067e3d818a945a3b"

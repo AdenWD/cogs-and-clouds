@@ -1671,7 +1671,7 @@ hash = "1b7e66e9ffe6e805f1e5a40069b874e15fcf51a9e6f73e678ca9074cd3bd7253"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "9901e8cd7b11bc16ed6ad0ff90b5c18612eedbe01a7d3144e2808610377f281b"
+hash = "cb954e211b686bd6b2b2b7ada7551f69e0b931848a593994493b8235f4f034f0"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
@@ -1895,7 +1895,7 @@ hash = "e947ec88e0e6fdd6fa94124ed39e190d78ad93d68d8d3d9f9fee2cc98cdc8690"
 
 [[files]]
 file = "config/fml.toml"
-hash = "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
+hash = "7ad71f21512db47ebc63fe0c31714507d249ca718c38599509ef7aa44120f87e"
 
 [[files]]
 file = "config/framedblocks-client.toml"
@@ -2227,7 +2227,7 @@ hash = "2027a1b29ce1966e09b853fdd9d07ef73ea954119e36ddf25d1eea60c113b38d"
 
 [[files]]
 file = "config/invmove/unrecognized.json"
-hash = "fd82e29f51a55ee09c2c1bfef702a6578c06ab36f7a7543986ba0cb947b40538"
+hash = "d0031bb0a8880889bf852d874aee35b038ea1f250e729939893193618ddcef1f"
 
 [[files]]
 file = "config/invmove/vanilla.json"
@@ -2239,7 +2239,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "3c84613973040893cbbafa4a78a586584806ef6acb7d8827ac6a1b480a50b7f5"
+hash = "81b90708c2a39bd5d09a6dd16b02b187c47f676237a66e8824a3a89a36e89ab8"
 preserve = true
 
 [[files]]
@@ -2489,7 +2489,7 @@ hash = "da637031b86fae6f6c484b17e09e73f67f45ba12f26a68efa62d78d838d8a102"
 
 [[files]]
 file = "config/metalupscaler-client.toml"
-hash = "a96ff931a7716f675795cb719941de93fcef6b842e0f0818078151c83d6f7c0d"
+hash = "b85339d49410575804f889725f0db44c11b82c4195852a4d3a208e2e832e9dba"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -2621,7 +2621,7 @@ hash = "fab13847ea71c596e329391bccb48f31695cf589e78b6d77a6410d1b5bbf1d9e"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "d5d5a9d5f0e394670c8ffbbc1a3f0619dcfe01b730f17e980c2473565423be04"
+hash = "d9b74a4481cecd36b99e060ccc97d3b5953756b38009cd8e6f3d18f87a3bf101"
 
 [[files]]
 file = "config/particle_core_config.toml"
@@ -2854,6 +2854,10 @@ hash = "b166d10fa0bcc9e9fc9d1bb109146c447594250501651f436ba07d827b21e658"
 [[files]]
 file = "config/reliable_remover/removal_example.json.disabled"
 hash = "16a06a73c5303deb1cfb092b2c211b4741ffad3c5adc3b32865c3c7ca0845a9a"
+
+[[files]]
+file = "config/renderscale.json5"
+hash = "802a59ad37c5a0e9ac6c4d8a19291a1cbd4c506775b2dfd770b4fe3fc75ad523"
 
 [[files]]
 file = "config/resourceful-config-web.json"
@@ -3266,6 +3270,93 @@ file = "config/submarine_hull.json"
 hash = "30ee22f54ebcd7db62f63988a64286ce9dbc2f326cf7ac1f00205797b50d765b"
 
 [[files]]
+file = "config/super_resolution/config.toml"
+hash = "3bcfae2b61dbc8de3082cb045a27c467641e04cb73c9bd1b1b03f852ceb34f63"
+
+[[files]]
+file = "config/super_resolution/libraries/amd_fidelityfx_upscaler_dx12.dll"
+hash = "d0dcccc74a43c44ba435b7a369b456e0970d8a4464e4bd683119b374f2c9fb46"
+
+[[files]]
+file = "config/super_resolution/libraries/f-libSuperResolutionD3D12_win64_release.pw.toml"
+hash = "0d40bf0de5ff18bea3f2008924fffe3ceb9b39793bd644dd58e3c5fd49e7a806"
+metafile = true
+
+[[files]]
+file = "config/super_resolution/libraries/f-libSuperResolutionFSR4_win64_release.pw.toml"
+hash = "df5f189c1edab69616278091272ca2830322202cebb1158d681120cd2a478e17"
+metafile = true
+
+[[files]]
+file = "config/super_resolution/libraries/f-libSuperResolutionFSR_win64_release.pw.toml"
+hash = "0a05d63b3902d7a39c70d47ceedff2b7a5eb8e2313a1b38e24b6e8fcf6ee25bf"
+metafile = true
+
+[[files]]
+file = "config/super_resolution/libraries/f-libSuperResolutionNGX_win64_release.pw.toml"
+hash = "24fa5ca395426d78109097cb33af0aa2bf13ff857519418e3504663b1adf3638"
+metafile = true
+
+[[files]]
+file = "config/super_resolution/libraries/f-libSuperResolutionStreamline_win64_release.pw.toml"
+hash = "b00295102f16e903c8c9fe1705469c40083976d92c4811e02339ee6cec0760ba"
+metafile = true
+
+[[files]]
+file = "config/super_resolution/libraries/f-libSuperResolutionXeSS_win64_release.pw.toml"
+hash = "811d00c62c955acf038c139b415e3131c2867963486daf367e4a895012d4803f"
+metafile = true
+
+[[files]]
+file = "config/super_resolution/libraries/f-libSuperResolution_win64_release.pw.toml"
+hash = "70d89e1b9acac200ea825ee1aace047c49537ad74a07f432ef5c5bcb40601205"
+metafile = true
+
+[[files]]
+file = "config/super_resolution/shader_caches/6e78eee0-bb0a-4480-bf68-f83cd94c8285.5e24e66fe8875a50812d3961538b4869.fragment.ogl.spv"
+hash = "7fc15645cc77c9e5485e5d00a533e5da51ae58a8f509dd2b31e9a54966ed5a6f"
+
+[[files]]
+file = "config/super_resolution/shader_caches/6e78eee0-bb0a-4480-bf68-f83cd94c8285.5e24e66fe8875a50812d3961538b4869.vertex.ogl.spv"
+hash = "b900c6bbfac83f6b5f2b01853bcff1a8d20b35387527736b7ba5b418c78d5108"
+
+[[files]]
+file = "config/super_resolution/shader_caches/FSR1_EASU.21632a80b5fb485de38f53ddb6904232.compute.ogl.spv"
+hash = "6b2b5c83703b777e7202f779bceae2dd12b4162873623daaa538af7f41f34d97"
+
+[[files]]
+file = "config/super_resolution/shader_caches/FSR1_RCAS.b4cff4adafb6d67cdc3c2bed6cbd44f6.compute.ogl.spv"
+hash = "0ef820b383f80cf242abcb215cb03999af71a2eccc119d6b1105fdbed9ec1039"
+
+[[files]]
+file = "config/super_resolution/shader_caches/fsr2_accumulate_v233.1670dc2f609c0de7bfa4a344e81c2cd3.compute.ogl.spv"
+hash = "585264264804031dd9115def3301bade94d29dd8fc801d8d7697f0118faffd1b"
+
+[[files]]
+file = "config/super_resolution/shader_caches/fsr2_accumulate_v233.cd64d15ebc8d5c57a927ff1f23805cb8.compute.ogl.spv"
+hash = "585264264804031dd9115def3301bade94d29dd8fc801d8d7697f0118faffd1b"
+
+[[files]]
+file = "config/super_resolution/shader_caches/fsr2_compute_luminance_pyramid_v233.b42f00861a74caed1f873a0bff8b6f96.compute.ogl.spv"
+hash = "6e70809634a0e349f8cbb4a074de9796d5e192b157529de7a6ccbb31cc035a75"
+
+[[files]]
+file = "config/super_resolution/shader_caches/fsr2_depth_clip_v233.04303fe7dfe5643fa0d58b2902b3b161.compute.ogl.spv"
+hash = "a20cf6059cce4d2f8ed52b90789af964c9292dbe4ca02c2e4455ef50c8b5a8b7"
+
+[[files]]
+file = "config/super_resolution/shader_caches/fsr2_lock_v233.747924e2c95cc22889cb58a4bdb2d013.compute.ogl.spv"
+hash = "306707d92609e80cbfb9f49b840d829122cc05711e8a8aeed8f575bdd0d42e64"
+
+[[files]]
+file = "config/super_resolution/shader_caches/fsr2_rcas_v233.e64a37f48e258363419df5a14cab475a.compute.ogl.spv"
+hash = "727b62684e60b74a209270a862d40847f6f585f8179d98c1993369a14df38314"
+
+[[files]]
+file = "config/super_resolution/shader_caches/fsr2_reconstruct_previous_depth_v233.68b85d1eb3830200395a5417a181986a.compute.ogl.spv"
+hash = "222c4799afe42b29a5ccef0e212f7b116b8b0cadf047082f75e105e10a223103"
+
+[[files]]
 file = "config/supplementaries-client.toml"
 hash = "56120643c3826fe4cb18a74859c030123c8da9d5faa899d13fa9bd6203e75e85"
 
@@ -3403,7 +3494,7 @@ hash = "31e78df15ea394de05862d3b24c5031ea3eddf102cd117834f62acd3491314e6"
 
 [[files]]
 file = "config/voxelsprout/report.json"
-hash = "737d756d6e4f7afe454eb7f3a2c3467917295181ad3cb66fd36441d58c8e942f"
+hash = "e6c96794dd14001f622ae4060626ae27ee8af2b2bd0c8b6bbd1cde094ba07b7f"
 
 [[files]]
 file = "config/voxelsprout/saves.json"
@@ -4249,11 +4340,6 @@ hash = "702de3dbaf2d26330a83a6a07f30bf8917069e0b6aec67a79f475d768055a3ba"
 metafile = true
 
 [[files]]
-file = "mods/MetalUpscaler-neoforge-0.5.0_mc1.21.1.pw.toml"
-hash = "430918dc470f94ec69c1f6cc504de56ab6841e1e4438af5544f05609a7203e2b"
-metafile = true
-
-[[files]]
 file = "mods/Quark-4.1-488.pw.toml"
 hash = "cc9652bb542cfb43606be17b980541bcf2cd7852a13ae0348ed754d24d490e29"
 metafile = true
@@ -4971,6 +5057,11 @@ metafile = true
 [[files]]
 file = "mods/cubcraft_checklist-1.0.0.pw.toml"
 hash = "5848615402a1443950609070f8d6a4230b3c5f3d28767268aa0d121620e359e6"
+metafile = true
+
+[[files]]
+file = "mods/cubcraft_scalefix-1.0.0.pw.toml"
+hash = "5ef63aeb66c44c776abc53828982a8e7dade3fb277176b709b1da6a0fcab6ee8"
 metafile = true
 
 [[files]]
@@ -5769,6 +5860,11 @@ hash = "bb60f53b7b1991ef341c57e2332719e1cebc86d72f17d635f1477a3b4b6c9ae1"
 metafile = true
 
 [[files]]
+file = "mods/renderscale.pw.toml"
+hash = "bf1b1f9f080fc0e69e9d316382569bc695cf3c796c4435c61b7651fb7155d93e"
+metafile = true
+
+[[files]]
 file = "mods/resource-pack-overrides.pw.toml"
 hash = "d199bec0d310cacaa8e9875b54f64ba07ea204c199ccd14533121c1da36ab9dd"
 metafile = true
@@ -6165,7 +6261,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "9df34e511dfbe3ded9b2d87ff694f4cce882a780c551ec914c6c6cc22acc2211"
+hash = "5de10e944ccfa4e3b2518196874c294572936717fd861f19ecf770b3e4d7c799"
 preserve = true
 
 [[files]]
@@ -8213,7 +8309,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/f-BSL_v10.1.8_Clrwl_1.0.5.zip.pw.toml"
-hash = "78fb992c142e7b57a84a5c89342b06e9585c39f542713daf5e59b78ad66e23c9"
+hash = "0ad1fb7df0558301c570362e75101e471175cc5a36ac16f38d11f9a02e317a4c"
 metafile = true
 preserve = true
 

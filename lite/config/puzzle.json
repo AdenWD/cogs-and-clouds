@@ -5,11 +5,16 @@
   "unlimitedRotations": true,
   "biggerModels": true,
   "debugMessages": false,
-  "hasCustomSplashScreen": false,
-  "backgroundColor": 15675965,
-  "progressBarColor": 16777215,
-  "progressBarBackgroundColor": 15675965,
+  "hasCustomSplashScreen": true,
+  "backgroundColor": -14083303,
+  "progressBarColor": -16777216,
+  "progressBarBackgroundColor": -12763842,
   "progressFrameColor": 16777215,
   "disableBlend": false,
-  "customBlendFunction": []
+  "customBlendFunction": [
+    "\u003coff|src",
+    "dst",
+    "srcA",
+    "dstA\u003e"
+  ]
 }

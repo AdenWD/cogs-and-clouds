@@ -1,0 +1,8 @@
+name = "libSuperResolutionNGX+win64+release"
+filename = "libSuperResolutionNGX+win64+release.dll"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/AdenWD/cogs-and-clouds/main/_files/f10fecc6d8-libSuperResolutionNGX_win64_release.dll"
+hash-format = "sha256"
+hash = "f10fecc6d8736c5e5a6630114ea45081cf795d642ddc81b43b2a576a3388edba"

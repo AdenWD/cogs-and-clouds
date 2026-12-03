@@ -1,0 +1,8 @@
+name = "libSuperResolutionStreamline+win64+release"
+filename = "libSuperResolutionStreamline+win64+release.dll"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/AdenWD/cogs-and-clouds/main/_files/721579f39c-libSuperResolutionStreamline_win64_release.dll"
+hash-format = "sha256"
+hash = "721579f39cd93f8747b8da85047537af0b70655a6c09474a327aa926cef41bdf"

@@ -196,13 +196,6 @@
   "size": 255737
  },
  {
-  "dst": "_files/4e1b5843b4-MetalUpscaler-neoforge-0.5.0_mc1.21.1.jar",
-  "variant": "Ultra",
-  "src": "mods/MetalUpscaler-neoforge-0.5.0+mc1.21.1.jar",
-  "sha256": "30168fb9ca7b303504c1b61fbf84a16648cfed6896f76144c46e46ad0bf0564e",
-  "size": 35218210
- },
- {
   "dst": "_files/4edd583ea1-betterinventory-neoforge-1.21.1-2.0.2.jar",
   "variant": "Ultra",
   "src": "mods/betterinventory-neoforge-1.21.1-2.0.2.jar",
@@ -236,6 +229,13 @@
   "src": "mods/cosmonautics-26.08.307.jar",
   "sha256": "7384ee241acae37fda73e8bfb2882b7ba73fd4c8c1123e58ae2573ac33459a91",
   "size": 22447039
+ },
+ {
+  "dst": "_files/56daed521c-Extra_Flowery_GUI.zip",
+  "variant": "Lite",
+  "src": "resourcepacks/Extra Flowery GUI.zip",
+  "sha256": "7c0b8100467325a3bbd6b619610866c44ebcbf36fbd9a84c067e3d818a945a3b",
+  "size": 72586
  },
  {
   "dst": "_files/5b6d57e171-create-1.21.1-6.0.10.jar",
@@ -397,6 +397,13 @@
   "src": "mods/arcon-1.05-prerelease-2.19.jar",
   "sha256": "fa5a7f8c331bc000be458dd3392fe57c36d9964a2a3e4dcf97c3fa0ebb740675",
   "size": 7647013
+ },
+ {
+  "dst": "_files/861dc6352f-cubcraft_scalefix-1.0.0.jar",
+  "variant": "Ultra",
+  "src": "mods/cubcraft_scalefix-1.0.0.jar",
+  "sha256": "61d2cbf48f89ea4ce9684431744d1b24bf195315dd2cd090f8bd3ff3da7cef3e",
+  "size": 6536
  },
  {
   "dst": "_files/87ef6ef7a9-Create_FTBQuests.zip",

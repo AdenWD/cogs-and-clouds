@@ -1,0 +1,8 @@
+name = "libSuperResolution+win64+release"
+filename = "libSuperResolution+win64+release.dll"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/AdenWD/cogs-and-clouds/main/_files/17dc60e885-libSuperResolution_win64_release.dll"
+hash-format = "sha256"
+hash = "17dc60e885d3585c4651cfb83cf5c7c077d998be9b9bf49b61ef5acae7a9440c"

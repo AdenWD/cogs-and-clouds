@@ -1,0 +1,8 @@
+name = "libSuperResolutionD3D12+win64+release"
+filename = "libSuperResolutionD3D12+win64+release.dll"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/AdenWD/cogs-and-clouds/main/_files/3dd9d82591-libSuperResolutionD3D12_win64_release.dll"
+hash-format = "sha256"
+hash = "3dd9d82591a0576dc4eb02a7bfa849e79108e782f3efac237a2c3c329a4250ff"
