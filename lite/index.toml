@@ -34,7 +34,7 @@ hash = "6d46bdc090d4bb9bdfb660be4ca94075dc08e09d5fed84108eba92a422a23c49"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "611a93b268bf2656931270631d9380f429dfa12ad30d9279aec0ced6b44f6e7c"
+hash = "fd4ce27b224c86b43301ade9a61200d121d051582901b3a0d8f1a7757c1dde80"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -1416,6 +1416,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 [[files]]
 file = "config/iris.properties"
 hash = "625a57f48b142a705a71a618a5bf96332e699c2439e43c3fc06fdbf48765e6db"
+preserve = true
 
 [[files]]
 file = "config/irisSearchSettings.toml"
