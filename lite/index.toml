@@ -35,6 +35,7 @@ hash = "6d46bdc090d4bb9bdfb660be4ca94075dc08e09d5fed84108eba92a422a23c49"
 [[files]]
 file = "config/DistantHorizons.toml"
 hash = "fd4ce27b224c86b43301ade9a61200d121d051582901b3a0d8f1a7757c1dde80"
+preserve = true
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -3462,7 +3463,7 @@ metafile = true
 
 [[files]]
 file = "mods/cubcraft_scalefix-1.0.0.pw.toml"
-hash = "5ef63aeb66c44c776abc53828982a8e7dade3fb277176b709b1da6a0fcab6ee8"
+hash = "ca12682100e86eb930a5ca5c056a73c04241e2537232216d400538755c8ef2ac"
 metafile = true
 
 [[files]]

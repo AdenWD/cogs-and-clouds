@@ -371,6 +371,13 @@
   "size": 292338
  },
  {
+  "dst": "_files/7bc78e0090-cubcraft_scalefix-1.0.0.jar",
+  "variant": "Ultra",
+  "src": "mods/cubcraft_scalefix-1.0.0.jar",
+  "sha256": "70a2fb0df5fa921aeded6bcc36b03d84a16d1747556a0e4ebbc8dcd9ab098430",
+  "size": 7836
+ },
+ {
   "dst": "_files/7cf40ec774-netherportalfix-neoforge-1.21.1-21.1.1.jar",
   "variant": "Ultra",
   "src": "mods/netherportalfix-neoforge-1.21.1-21.1.1.jar",
@@ -397,13 +404,6 @@
   "src": "mods/arcon-1.05-prerelease-2.19.jar",
   "sha256": "fa5a7f8c331bc000be458dd3392fe57c36d9964a2a3e4dcf97c3fa0ebb740675",
   "size": 7647013
- },
- {
-  "dst": "_files/861dc6352f-cubcraft_scalefix-1.0.0.jar",
-  "variant": "Ultra",
-  "src": "mods/cubcraft_scalefix-1.0.0.jar",
-  "sha256": "61d2cbf48f89ea4ce9684431744d1b24bf195315dd2cd090f8bd3ff3da7cef3e",
-  "size": 6536
  },
  {
   "dst": "_files/87ef6ef7a9-Create_FTBQuests.zip",
