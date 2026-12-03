@@ -1896,6 +1896,7 @@ hash = "e947ec88e0e6fdd6fa94124ed39e190d78ad93d68d8d3d9f9fee2cc98cdc8690"
 [[files]]
 file = "config/fml.toml"
 hash = "7ad71f21512db47ebc63fe0c31714507d249ca718c38599509ef7aa44120f87e"
+preserve = true
 
 [[files]]
 file = "config/framedblocks-client.toml"
@@ -5061,7 +5062,7 @@ metafile = true
 
 [[files]]
 file = "mods/cubcraft_scalefix-1.0.0.pw.toml"
-hash = "ca12682100e86eb930a5ca5c056a73c04241e2537232216d400538755c8ef2ac"
+hash = "744c7cf37fba78065e0eaf1c66bb0d2b081097a5067d864997fbfaaaf9b6762b"
 metafile = true
 
 [[files]]

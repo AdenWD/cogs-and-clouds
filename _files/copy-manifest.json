@@ -336,6 +336,13 @@
   "size": 6786784
  },
  {
+  "dst": "_files/73421c4e4e-cubcraft_scalefix-1.0.0.jar",
+  "variant": "Ultra",
+  "src": "mods/cubcraft_scalefix-1.0.0.jar",
+  "sha256": "302acf13fa5257966883ee0a9a383764fa2858604d60adbbd8dc9b56992976a6",
+  "size": 9993
+ },
+ {
   "dst": "_files/743b05c28e-create_submarine-3.4.8.jar",
   "variant": "Ultra",
   "src": "mods/create_submarine-3.4.8.jar",
@@ -369,13 +376,6 @@
   "src": "mods/JustEnoughResources-NeoForge-1.21.1-1.6.0.57.jar",
   "sha256": "5c905e20206ac94624aee732da19ea9816de0c3f4961a2bc5c2167f04cb15908",
   "size": 292338
- },
- {
-  "dst": "_files/7bc78e0090-cubcraft_scalefix-1.0.0.jar",
-  "variant": "Ultra",
-  "src": "mods/cubcraft_scalefix-1.0.0.jar",
-  "sha256": "70a2fb0df5fa921aeded6bcc36b03d84a16d1747556a0e4ebbc8dcd9ab098430",
-  "size": 7836
  },
  {
   "dst": "_files/7cf40ec774-netherportalfix-neoforge-1.21.1-21.1.1.jar",

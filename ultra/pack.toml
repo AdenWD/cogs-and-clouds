@@ -1,12 +1,12 @@
 name = "Cogs & Clouds - Ultra"
 author = "Aden"
-version = "1.0.27"
+version = "1.0.28"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "1b774303a32d65b0e8eda7165718314a14fe519d7a77f50e6903de273187a3e4"
+hash = "3d4e374de052ba80b9e285844ff97e48d26c58c8843da692cc4c8f4942e2db8e"
 
 [versions]
 minecraft = "1.21.1"
