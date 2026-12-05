@@ -2783,6 +2783,11 @@ hash = "702de3dbaf2d26330a83a6a07f30bf8917069e0b6aec67a79f475d768055a3ba"
 metafile = true
 
 [[files]]
+file = "mods/MetalUpscaler-neoforge-0.5.0_mc1.21.1.pw.toml"
+hash = "430918dc470f94ec69c1f6cc504de56ab6841e1e4438af5544f05609a7203e2b"
+metafile = true
+
+[[files]]
 file = "mods/Quark-4.1-488.pw.toml"
 hash = "cc9652bb542cfb43606be17b980541bcf2cd7852a13ae0348ed754d24d490e29"
 metafile = true
@@ -3060,6 +3065,16 @@ metafile = true
 [[files]]
 file = "mods/collective.pw.toml"
 hash = "7661c99d3eb5e980d392f409575ea3d29874ec3cb6cb3f84e9a3ebcd861c37c6"
+metafile = true
+
+[[files]]
+file = "mods/colorwheel-patcher.pw.toml"
+hash = "dd4dc57f388fd87a890c7a95b774c5905947d038c5382833f3180376f7ef67b2"
+metafile = true
+
+[[files]]
+file = "mods/colorwheel.pw.toml"
+hash = "cf01f8510d83171f5b29c42018df41155104958e888ef7b8fd8749c7a617cf3f"
 metafile = true
 
 [[files]]
@@ -3798,6 +3813,11 @@ hash = "49a295be07d2a8d1bddcd48514b2ef19286006d5ca50f29776e3e45dcde1bf57"
 metafile = true
 
 [[files]]
+file = "mods/iris.pw.toml"
+hash = "4a911f7fb9b236803b64d48974d01d08d4e9c4302a9fd419f7e666479aa16c39"
+metafile = true
+
+[[files]]
 file = "mods/item-highlighter.pw.toml"
 hash = "cc9b1561818484437a4b3b2f26c0d6a14daa2ff223a00f1430cf4a9c6504e948"
 metafile = true
@@ -3925,11 +3945,6 @@ metafile = true
 [[files]]
 file = "mods/lootr.pw.toml"
 hash = "578056a74461e5775499149d9d410679e722a70fa67df1eff5c5b43132eb18c8"
-metafile = true
-
-[[files]]
-file = "mods/luxium-neoforge-2.8.6-pre-alpha-1.21.1-fixfixfixfix.pw.toml"
-hash = "eb9519d84991cfb52eadac0b2301c42e05d6c755a24f17cc98aed66ca6703139"
 metafile = true
 
 [[files]]
@@ -6410,6 +6425,16 @@ metafile = true
 file = "shaderpacks/photon_v1.3b.zip.txt"
 hash = "06a05ada5c1bf02f610a85c25a96b09c55db0ebc5558be3fc7c820d16191bfbe"
 preserve = true
+
+[[files]]
+file = "shaderpacks/nostalgia-shader.pw.toml"
+hash = "c889cdbd8131aabcdb3f7e16bec343d877025a0862b4c033d4a95febca21d187"
+metafile = true
+
+[[files]]
+file = "shaderpacks/sildurs-vibrant-shaders.pw.toml"
+hash = "dec102251839670c389730341619c70085dd90ed58956ae0b4cb31b74a5a6b86"
+metafile = true
 
 [[files]]
 file = "resourcepacks/rappenems-reforge.pw.toml"

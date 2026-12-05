@@ -8357,6 +8357,16 @@ hash = "5d92ff027fb68782a72661535deadc8672b82be609e941c781a28f51837d6dfa"
 preserve = true
 
 [[files]]
+file = "shaderpacks/nostalgia-shader.pw.toml"
+hash = "c889cdbd8131aabcdb3f7e16bec343d877025a0862b4c033d4a95febca21d187"
+metafile = true
+
+[[files]]
+file = "shaderpacks/sildurs-vibrant-shaders.pw.toml"
+hash = "d98e7973e77cd40178437d0eda9be19b23fb81c4fad4de960c62ead59380edcf"
+metafile = true
+
+[[files]]
 file = "resourcepacks/rappenems-reforge.pw.toml"
 hash = "46e5909732e57dcefac56d510b440e60320486579ba88db8425fe83ff9784345"
 metafile = true
