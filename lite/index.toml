@@ -6363,8 +6363,7 @@ hash = "51ec319e54931601843c25171ec3e18f62821799c0b13c39103c04c99aa892f3"
 
 [[files]]
 file = "servers.dat"
-hash = "79c6f18550e4a163c6a0ae82200238eed830bf92feb7e1e96dc35654da1915c9"
-preserve = true
+hash = "bbe3df796c4488333dc3da6403ee9db2b5070c346d80e95b214142ad2ed78de5"
 
 [[files]]
 file = "shaderpacks/BSL_v10.1.8.zip.txt"
