@@ -2783,11 +2783,6 @@ hash = "702de3dbaf2d26330a83a6a07f30bf8917069e0b6aec67a79f475d768055a3ba"
 metafile = true
 
 [[files]]
-file = "mods/MetalUpscaler-neoforge-0.5.0_mc1.21.1.pw.toml"
-hash = "430918dc470f94ec69c1f6cc504de56ab6841e1e4438af5544f05609a7203e2b"
-metafile = true
-
-[[files]]
 file = "mods/Quark-4.1-488.pw.toml"
 hash = "cc9652bb542cfb43606be17b980541bcf2cd7852a13ae0348ed754d24d490e29"
 metafile = true
@@ -3803,11 +3798,6 @@ hash = "49a295be07d2a8d1bddcd48514b2ef19286006d5ca50f29776e3e45dcde1bf57"
 metafile = true
 
 [[files]]
-file = "mods/iris.pw.toml"
-hash = "4a911f7fb9b236803b64d48974d01d08d4e9c4302a9fd419f7e666479aa16c39"
-metafile = true
-
-[[files]]
 file = "mods/item-highlighter.pw.toml"
 hash = "cc9b1561818484437a4b3b2f26c0d6a14daa2ff223a00f1430cf4a9c6504e948"
 metafile = true
@@ -3935,6 +3925,11 @@ metafile = true
 [[files]]
 file = "mods/lootr.pw.toml"
 hash = "578056a74461e5775499149d9d410679e722a70fa67df1eff5c5b43132eb18c8"
+metafile = true
+
+[[files]]
+file = "mods/luxium-neoforge-2.8.6-pre-alpha-1.21.1-fixfixfixfix.pw.toml"
+hash = "eb9519d84991cfb52eadac0b2301c42e05d6c755a24f17cc98aed66ca6703139"
 metafile = true
 
 [[files]]
@@ -6364,6 +6359,7 @@ hash = "51ec319e54931601843c25171ec3e18f62821799c0b13c39103c04c99aa892f3"
 [[files]]
 file = "servers.dat"
 hash = "bbe3df796c4488333dc3da6403ee9db2b5070c346d80e95b214142ad2ed78de5"
+preserve = true
 
 [[files]]
 file = "shaderpacks/BSL_v10.1.8.zip.txt"

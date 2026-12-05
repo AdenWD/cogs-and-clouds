@@ -1,0 +1,13 @@
+name = "Luxium: Let there be light"
+filename = "luxium-neoforge-2.8.6-pre-alpha-1.21.1-fixfixfixfix.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "da08ef3a60b277e20faa5785b3d6fe617517500d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9978520
+project-id = 1463807

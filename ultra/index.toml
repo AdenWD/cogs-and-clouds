@@ -8281,6 +8281,7 @@ hash = "35a3b2806a086fafc76ac7e813ba28d721aa0187d1b3215d32ca62785236cfbd"
 [[files]]
 file = "servers.dat"
 hash = "bbe3df796c4488333dc3da6403ee9db2b5070c346d80e95b214142ad2ed78de5"
+preserve = true
 
 [[files]]
 file = "shaderpacks/BSL_v10.1.8_Clrwl_1.0.5.pw.toml"

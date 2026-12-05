@@ -30,3 +30,6 @@ If Prism asks which Java to use, let it download Java 21 automatically.
 
 - `ultra/` and `lite/` are [packwiz](https://packwiz.infra.link/) packs. Mods from Modrinth are referenced by download link. Patched or non-Modrinth jars and packs live in `_files/`.
 - To publish changes, Claude rebuilds the pack from your Prism instances and you run `Downloads\cogs-pack-tools\2-publish.bat`.
+
+## Credits
+- Luxium: Let there be light by **Vinlanx** - https://www.curseforge.com/minecraft/mc-mods/luxium (official unmodified file, downloaded from CurseForge by the installer)
