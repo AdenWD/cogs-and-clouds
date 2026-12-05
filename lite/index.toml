@@ -35,6 +35,7 @@ hash = "6d46bdc090d4bb9bdfb660be4ca94075dc08e09d5fed84108eba92a422a23c49"
 [[files]]
 file = "config/DistantHorizons.toml"
 hash = "00419ae62945ed2f21ca5723ad4015f6f6389083160f70dbcf78b8564ef2e9ba"
+preserve = true
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -2754,6 +2755,11 @@ metafile = true
 [[files]]
 file = "mods/Aoc_Core_1.21_v2.pw.toml"
 hash = "620635e5cf657c1dc425d001800eabb8518fa928a2ab685e7d3614b597d9ceff"
+metafile = true
+
+[[files]]
+file = "mods/BestInPack-neoforge-1.21-1.21.1-0.9.8.pw.toml"
+hash = "672ea71ca85723d2cda066531de2e5708b6722af7ca152b23d1d194ae9c08fbd"
 metafile = true
 
 [[files]]
@@ -6409,3 +6415,8 @@ metafile = true
 file = "shaderpacks/photon_v1.3b.zip.txt"
 hash = "06a05ada5c1bf02f610a85c25a96b09c55db0ebc5558be3fc7c820d16191bfbe"
 preserve = true
+
+[[files]]
+file = "resourcepacks/rappenems-reforge.pw.toml"
+hash = "46e5909732e57dcefac56d510b440e60320486579ba88db8425fe83ff9784345"
+metafile = true

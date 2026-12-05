@@ -1,0 +1,8 @@
+name = "BestInPack-neoforge-1.21-1.21.1-0.9.8"
+filename = "BestInPack-neoforge-1.21-1.21.1-0.9.8.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/AdenWD/cogs-and-clouds/main/_files/5a7a87f532-BestInPack-neoforge-1.21-1.21.1-0.9.8.jar"
+hash-format = "sha256"
+hash = "f59f28591d8155b7b9af6f78619cc7a97e0a0798de09ddf4e0440359e9e06f3c"

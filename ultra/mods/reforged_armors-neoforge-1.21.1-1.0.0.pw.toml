@@ -1,0 +1,13 @@
+name = "Reforged armor v1.5"
+filename = "reforged_armors-neoforge-1.21.1-1.0.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "4479bbad25fcdd2e258fc7db461d9cb2793ee383"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8397852
+project-id = 1603159

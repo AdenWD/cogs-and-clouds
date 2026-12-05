@@ -1,0 +1,13 @@
+name = "Rappenem's Reforge"
+filename = "Rappenem's Reforge v1.16.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/bpCFbDTV/versions/XWssywLl/Rappenem%27s%20Reforge%20v1.16.zip"
+hash-format = "sha512"
+hash = "450efe1a7e21c98add3dc66bc60878aedd8ee657a9943e9a667f85f452a2b8d66d1eae2d71214a8ca2f38b0d4e52edbfc5fae32922e84a731a26e0fba6d73720"
+
+[update]
+[update.modrinth]
+mod-id = "bpCFbDTV"
+version = "XWssywLl"

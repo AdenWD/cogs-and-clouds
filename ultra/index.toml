@@ -4321,6 +4321,11 @@ hash = "620635e5cf657c1dc425d001800eabb8518fa928a2ab685e7d3614b597d9ceff"
 metafile = true
 
 [[files]]
+file = "mods/BestInPack-neoforge-1.21-1.21.1-0.9.8.pw.toml"
+hash = "672ea71ca85723d2cda066531de2e5708b6722af7ca152b23d1d194ae9c08fbd"
+metafile = true
+
+[[files]]
 file = "mods/CreateFastSchematicCannon-2.6.1-neoforge-1.21.1.pw.toml"
 hash = "4c9e9e79c45e86e3b79f80aec68c1d1e5e4685550224a9f9a5a8b09211a464ac"
 metafile = true
@@ -5853,6 +5858,11 @@ metafile = true
 [[files]]
 file = "mods/reforged-accurate-block-placement.pw.toml"
 hash = "889ef13fff8330e6c5c3dde1cf97276e402773ec93e57cfca7ed5bf40ddf8ca9"
+metafile = true
+
+[[files]]
+file = "mods/reforged_armors-neoforge-1.21.1-1.0.0.pw.toml"
+hash = "c15a5977a108dbff56078db6e4a838a55f6c4c71190903326d13645ee5693240"
 metafile = true
 
 [[files]]
@@ -8345,3 +8355,8 @@ preserve = true
 file = "shaderpacks/photon_v1.4.zip.txt"
 hash = "5d92ff027fb68782a72661535deadc8672b82be609e941c781a28f51837d6dfa"
 preserve = true
+
+[[files]]
+file = "resourcepacks/rappenems-reforge.pw.toml"
+hash = "46e5909732e57dcefac56d510b440e60320486579ba88db8425fe83ff9784345"
+metafile = true

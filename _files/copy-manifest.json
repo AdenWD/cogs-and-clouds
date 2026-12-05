@@ -245,6 +245,13 @@
   "size": 72586
  },
  {
+  "dst": "_files/5a7a87f532-BestInPack-neoforge-1.21-1.21.1-0.9.8.jar",
+  "variant": "Ultra",
+  "src": "mods/BestInPack-neoforge-1.21-1.21.1-0.9.8.jar",
+  "sha256": "f59f28591d8155b7b9af6f78619cc7a97e0a0798de09ddf4e0440359e9e06f3c",
+  "size": 158413
+ },
+ {
   "dst": "_files/5b6d57e171-create-1.21.1-6.0.10.jar",
   "variant": "Ultra",
   "src": "mods/create-1.21.1-6.0.10.jar",
