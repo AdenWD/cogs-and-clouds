@@ -706,6 +706,10 @@ file = "config/ctov-common.toml"
 hash = "83e175ed1b88c7cd35d0892e4fcef07efc99105c0c512cb7bdce7154e9f73d78"
 
 [[files]]
+file = "config/cubcraft_macdefaults.properties"
+hash = "0db451d1c13b67dbd69d8ef1fc116957604bf93df742a9c1f2c9bc57d26f815a"
+
+[[files]]
 file = "config/cubes_without_borders.json"
 hash = "a4aee6e8a5d70b99ff27b14f9093c519909d96e54e1e1a06caff60b186696786"
 
@@ -3484,7 +3488,7 @@ metafile = true
 
 [[files]]
 file = "mods/cubcraft_scalefix-1.0.0.pw.toml"
-hash = "744c7cf37fba78065e0eaf1c66bb0d2b081097a5067d864997fbfaaaf9b6762b"
+hash = "ebb66831e543d666f3ba11f538082259dbb33f8e7c443463f2bf997ba845fba2"
 metafile = true
 
 [[files]]

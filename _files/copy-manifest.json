@@ -350,13 +350,6 @@
   "size": 6786784
  },
  {
-  "dst": "_files/73421c4e4e-cubcraft_scalefix-1.0.0.jar",
-  "variant": "Ultra",
-  "src": "mods/cubcraft_scalefix-1.0.0.jar",
-  "sha256": "302acf13fa5257966883ee0a9a383764fa2858604d60adbbd8dc9b56992976a6",
-  "size": 9993
- },
- {
   "dst": "_files/743b05c28e-create_submarine-3.4.8.jar",
   "variant": "Ultra",
   "src": "mods/create_submarine-3.4.8.jar",
@@ -586,6 +579,13 @@
   "src": "mods/thaumaturge_null_field-1.21.1-1.0.0.jar",
   "sha256": "e24b78f930ae2364697fc088b8de0f6db3dded05d9b80f271fc466b28f8b135a",
   "size": 297103
+ },
+ {
+  "dst": "_files/cf3744b679-cubcraft_scalefix-1.0.0.jar",
+  "variant": "Ultra",
+  "src": "mods/cubcraft_scalefix-1.0.0.jar",
+  "sha256": "4d188fb76b2069e9ee0a702054289d6b269865db9395ac8ffaf06f0b26784e91",
+  "size": 15269
  },
  {
   "dst": "_files/d048219b26-creategarnished-april-foods-26-neoforged.jar",
