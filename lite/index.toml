@@ -2038,7 +2038,7 @@ hash = "16a06a73c5303deb1cfb092b2c211b4741ffad3c5adc3b32865c3c7ca0845a9a"
 
 [[files]]
 file = "config/renderscale.json5"
-hash = "764f652c2811ce78213997d6082fd2af771e67082ba582897535a6d448e253df"
+hash = "bc871868ae2be2879ed3e5580c015f8789e062a148e92832a8a43c1c8d870916"
 
 [[files]]
 file = "config/resourceful-config-web.json"
