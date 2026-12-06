@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","mod/punchy:resourcepacks/punchy","fabric","mod_resources","srl_cm/mc_rebalance_datapack","mod/copper_age_patch:resourcepacks/modern_copper_golem_spawn_egg","mod/copper_age_patch:resourcepacks/copper_trims","moonlight:merged_pack","file/Musgo 1.21.1 Below.zip","file/Nature X - 12.2 [1.21.1].zip","file/Patrix_1.21_32x_basic.zip","file/Patrix_1.21_32x_addon.zip","file/Patrix_1.21_32x_bonus.zip","file/Patrix_1.21_models.zip","file/Adens Items - Vanilla + Mizuno.zip","file/Universal_3D_Archery_1.21-1_1.0.zip","file/Enchanced Harness.zip","file/Enchanced Armors.zip","file/Simple Grass Flowers v2.0.0.zip","file/UltiCraft-Models3D-2.88.0.zip","file/Better Scaffolding Visibility.zip","file/Create_UI_1.21.zip","file/Farmer GUI  1.20.2+[1.7.8].zip","file/Farmer GUI - Compats \u0026 Fixes 1.3.2.zip","file/Fancy Crops v1.3.zip","file/Create_FTBQuests.zip","file/AOC Resources.zip","file/Create_Addons_Fix_v1.zip","file/Create_Style_Hopper_24_5_29.zip","file/Create Touch-Ups v1.0.zip","file/CU - 3d Wrench.zip","file/FreshAnimations_v1.10.4.zip","file/FA+All_Extensions-v1.8.1.zip","file/FA+Player-v1.1.zip","file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip","file/Enhanced Audio r7.zip","file/Enhanced Audio Ambience r2.zip","file/Adens Aeronautica Title.zip","generated/fragmentum_layer","file/FA 1.21.1 Fix.zip","file/MoveThoseHands-1.3.2.zip","mod/wilderflowers:resourcepacks/wildflowers","bookofdragons_genetics_core"]
+resourcePacks:["vanilla","mod/punchy:resourcepacks/punchy","fabric","mod_resources","srl_cm/mc_rebalance_datapack","mod/copper_age_patch:resourcepacks/modern_copper_golem_spawn_egg","mod/copper_age_patch:resourcepacks/copper_trims","moonlight:merged_pack","file/Rappenem\u0027s Reforge v1.16.zip","file/Musgo 1.21.1 Below.zip","file/Nature X - 12.2 [1.21.1].zip","file/Simple Grass Flowers v2.0.0.zip","file/Better Scaffolding Visibility.zip","file/Create_UI_1.21.zip","file/Farmer GUI  1.20.2+[1.7.8].zip","file/Farmer GUI - Compats \u0026 Fixes 1.3.2.zip","file/Fancy Crops v1.3.zip","file/Create_FTBQuests.zip","file/AOC Resources.zip","file/Create_Addons_Fix_v1.zip","file/Create_Style_Hopper_24_5_29.zip","file/Create Touch-Ups v1.0.zip","file/CU - 3d Wrench.zip","file/FreshAnimations_v1.10.4.zip","file/FA+All_Extensions-v1.8.1.zip","file/FA+Player-v1.1.zip","file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip","file/Enhanced Audio r7.zip","file/Enhanced Audio Ambience r2.zip","file/MoveThoseHands-1.3.2.zip","file/Adens Aeronautica Title.zip","generated/fragmentum_layer","file/FA 1.21.1 Fix.zip","mod/wilderflowers:resourcepacks/wildflowers","bookofdragons_genetics_core"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -130,14 +130,10 @@ key_key.bookofdragons.dismount:key.keyboard.r
 key_key.bookofdragons.grab:key.keyboard.x
 key_key.bookofdragons.target_lock:key.keyboard.z
 key_key.modernfix.config:key.keyboard.unknown
-key_iris.keybind.reload:key.keyboard.r
-key_iris.keybind.toggleShaders:key.keyboard.k
-key_iris.keybind.shaderPackSelection:key.keyboard.o
-key_iris.keybind.wireframe:key.keyboard.unknown
 key_quark.keybind.autorun:key.keyboard.unknown
-key_supplementaries.keybind.quiver:key.keyboard.v
 key_quark.keybind.back:key.mouse.4
 key_quark.keybind.camera_mode:key.keyboard.f12
+key_supplementaries.keybind.quiver:key.keyboard.v
 key_quark.keybind.transfer_insert:key.keyboard.unknown
 key_quark.keybind.transfer_extract:key.keyboard.unknown
 key_quark.keybind.shift_lock:key.keyboard.unknown
@@ -171,11 +167,11 @@ key_key.corpse.death_history:key.keyboard.u
 key_key.libtooltips.expand:key.keyboard.left.shift
 key_key.dynamic_fps.toggle_forced:key.keyboard.unknown
 key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
+key_key.bestinpack.open:key.keyboard.b
 key_key.punchy.open_main_menu:key.keyboard.f8
 key_key.punchy.inspect:key.keyboard.i
 key_key.immersiveoverlays.toggle:key.keyboard.unknown
 key_key.immersiveoverlays.settings:key.keyboard.unknown
-key_key.super_resolution.open_config:key.keyboard.f6
 key_key.maps3d.open_frame_settings:key.keyboard.m
 key_create_mobile_packages.keyinfo.open_portable_stock_ticker:key.keyboard.g
 key_create_mobile_packages.keyinfo.open_player_networks_screen:key.keyboard.h
@@ -240,6 +236,10 @@ key_key.jei.closeRecipeGui:key.keyboard.escape
 key_key.jei.copy.recipe.id:key.keyboard.unknown
 key_key.reliable_remover.emi_delete:key.keyboard.delete
 key_key.reliable_remover.jei_delete:key.keyboard.delete
+key_iris.keybind.reload:key.keyboard.r
+key_iris.keybind.toggleShaders:key.keyboard.k
+key_iris.keybind.shaderPackSelection:key.keyboard.o
+key_iris.keybind.wireframe:key.keyboard.unknown
 key_key.buildprint.open:key.keyboard.b
 key_key.buildprint.editor:key.keyboard.g
 key_key.buildprint.assist:key.keyboard.n
@@ -277,6 +277,7 @@ key_gui.xaero_alternative_list_players:key.keyboard.unknown
 key_gui.xaero_toggle_tracked_players_on_map:key.keyboard.unknown
 key_gui.xaero_toggle_tracked_players_in_world:key.keyboard.unknown
 key_gui.xaero_toggle_pac_chunk_claims:key.keyboard.unknown
+key_key.reforged_armors.open_menu:key.keyboard.v
 key_gui.xaero_open_map:key.keyboard.m
 key_gui.xaero_open_settings:key.keyboard.right.bracket
 key_gui.xaero_world_map_server_settings:key.keyboard.unknown

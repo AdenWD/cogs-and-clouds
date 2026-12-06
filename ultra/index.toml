@@ -2858,7 +2858,7 @@ hash = "16a06a73c5303deb1cfb092b2c211b4741ffad3c5adc3b32865c3c7ca0845a9a"
 
 [[files]]
 file = "config/renderscale.json5"
-hash = "802a59ad37c5a0e9ac6c4d8a19291a1cbd4c506775b2dfd770b4fe3fc75ad523"
+hash = "764f652c2811ce78213997d6082fd2af771e67082ba582897535a6d448e253df"
 
 [[files]]
 file = "config/resourceful-config-web.json"
@@ -6272,7 +6272,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "5de10e944ccfa4e3b2518196874c294572936717fd861f19ecf770b3e4d7c799"
+hash = "694cd84f4fd03a2f0595f0a11db2c4906ae3d3022c564f5885b40889f5a6c8cb"
 preserve = true
 
 [[files]]
@@ -8364,6 +8364,11 @@ metafile = true
 [[files]]
 file = "shaderpacks/sildurs-vibrant-shaders.pw.toml"
 hash = "d98e7973e77cd40178437d0eda9be19b23fb81c4fad4de960c62ead59380edcf"
+metafile = true
+
+[[files]]
+file = "mods/renderscale-disabled.pw.toml"
+hash = "7e7ad4badf6dfcd407e5397e21fa56b75badf1f706af4080c521a26e398a9117"
 metafile = true
 
 [[files]]
