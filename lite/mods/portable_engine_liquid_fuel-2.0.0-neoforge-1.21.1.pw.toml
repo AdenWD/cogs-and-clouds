@@ -1,0 +1,8 @@
+name = "portable_engine_liquid_fuel-2.0.0-neoforge-1.21.1"
+filename = "portable_engine_liquid_fuel-2.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/AdenWD/cogs-and-clouds/main/_files/f9602c7f9a-portable_engine_liquid_fuel-2.0.0-neoforge-1.21.1.jar"
+hash-format = "sha256"
+hash = "39bd87ba2731d2f2416f464120f9019e733558156dbcf85552ef3d5e0703b11b"

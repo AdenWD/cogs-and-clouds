@@ -651,6 +651,13 @@
   "size": 150148
  },
  {
+  "dst": "_files/f9602c7f9a-portable_engine_liquid_fuel-2.0.0-neoforge-1.21.1.jar",
+  "variant": "Ultra",
+  "src": "mods/portable_engine_liquid_fuel-2.0.0-neoforge-1.21.1.jar",
+  "sha256": "39bd87ba2731d2f2416f464120f9019e733558156dbcf85552ef3d5e0703b11b",
+  "size": 133486
+ },
+ {
   "dst": "_files/fa51ed53dc-Adens_Aeronautica_Title.zip",
   "variant": "Lite",
   "src": "resourcepacks/Adens Aeronautica Title.zip",

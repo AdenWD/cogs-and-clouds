@@ -1825,6 +1825,10 @@ file = "config/paxi/datapacks/CreateRubberworks_Compat_v6.zip"
 hash = "e0ae045bd62336414f8bb9719ac32abf789e1c09ba474a57fd7c602abb10dd7c"
 
 [[files]]
+file = "config/paxi/datapacks/CubCraft_PortableEngine_DieselFuels.zip"
+hash = "b12f1f357ba5ac4452afc8d12d8fa11daed3657b099887c282156c22aabe0b75"
+
+[[files]]
 file = "config/paxi/datapacks/Ember_Biome_Removal_1.21.1.zip"
 hash = "e4986bbbbbbf33740e5b962874ff27b9607bb1072daf6a7067b92ed78ea19708"
 
@@ -4159,6 +4163,11 @@ metafile = true
 [[files]]
 file = "mods/polymorph.pw.toml"
 hash = "094b907d021da409826ef961e5665557bf94260e8e0014d4a63000b4611da3a9"
+metafile = true
+
+[[files]]
+file = "mods/portable_engine_liquid_fuel-2.0.0-neoforge-1.21.1.pw.toml"
+hash = "7d10576b47ca5c3180813badd05265fc466e9452557cc720fa10368321c57dd6"
 metafile = true
 
 [[files]]
