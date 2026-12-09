@@ -132,8 +132,8 @@ key_key.bookofdragons.target_lock:key.keyboard.z
 key_key.modernfix.config:key.keyboard.unknown
 key_quark.keybind.autorun:key.keyboard.unknown
 key_quark.keybind.back:key.mouse.4
-key_quark.keybind.camera_mode:key.keyboard.f12
 key_supplementaries.keybind.quiver:key.keyboard.v
+key_quark.keybind.camera_mode:key.keyboard.f12
 key_quark.keybind.transfer_insert:key.keyboard.unknown
 key_quark.keybind.transfer_extract:key.keyboard.unknown
 key_quark.keybind.shift_lock:key.keyboard.unknown
@@ -167,6 +167,8 @@ key_key.corpse.death_history:key.keyboard.u
 key_key.libtooltips.expand:key.keyboard.left.shift
 key_key.dynamic_fps.toggle_forced:key.keyboard.unknown
 key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
+key_key.fieldguide.open:key.keyboard.b
+key_key.fieldguide.scan:key.keyboard.unknown
 key_key.bestinpack.open:key.keyboard.b
 key_key.punchy.open_main_menu:key.keyboard.f8
 key_key.punchy.inspect:key.keyboard.i
@@ -285,6 +287,8 @@ key_gui.xaero_map_zoom_in:key.keyboard.unknown
 key_gui.xaero_map_zoom_out:key.keyboard.unknown
 key_gui.xaero_quick_confirm:key.keyboard.right.shift
 key_gui.xaero_toggle_dimension:key.keyboard.unknown
+key_key.irons_artifice.open_modifier_menu:key.keyboard.g
+key_key.irons_artifice.reload:key.keyboard.r
 key_simulated.keyinfo.rotate_mode:key.keyboard.tab
 key_simulated.keyinfo.scroll_up:key.keyboard.unknown
 key_simulated.keyinfo.scroll_down:key.keyboard.unknown
@@ -429,8 +433,8 @@ key_key.aeronautics_curios_compat.remote_use:key.keyboard.y
 key_gui.xaero_pac_key_open_menu:key.keyboard.backslash
 key_keybind.invmove.toggleMove:key.keyboard.unknown
 key_key.entityculling.toggle:key.keyboard.unknown
-key_key.punchy.triggerable.sword_inspect_rework:key.keyboard.g
 key_key.punchy.triggerable.sword_inspect_old:key.keyboard.j
+key_key.punchy.triggerable.sword_inspect_rework:key.keyboard.g
 soundCategory_master:0.777317880794702
 soundCategory_music:0.0
 soundCategory_record:1.0

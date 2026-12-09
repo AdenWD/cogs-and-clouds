@@ -1,0 +1,2 @@
+#Tue Dec 08 19:38:50 PST 2026
+SHADOW_ENTITY=false
