@@ -3676,6 +3676,11 @@ hash = "7d92efa1c6cc55bab650bc48af7fc2af75fa7f0b1f329ec8ba01bff22dc3d5b4"
 metafile = true
 
 [[files]]
+file = "mods/field-guide.pw.toml"
+hash = "1310a75d2e85c2540af63d50883bbe045406619cad4faa102923e4beeccd8273"
+metafile = true
+
+[[files]]
 file = "mods/forgified-fabric-api-0.116.15_2.3.6_1.21.1.pw.toml"
 hash = "0a35ca9f6e41b17e586a14806d10da03efa1c671497caee6b88414e709edac01"
 metafile = true
@@ -3823,6 +3828,21 @@ metafile = true
 [[files]]
 file = "mods/iris.pw.toml"
 hash = "4a911f7fb9b236803b64d48974d01d08d4e9c4302a9fd419f7e666479aa16c39"
+metafile = true
+
+[[files]]
+file = "mods/irons-artifice.pw.toml"
+hash = "35b3ee302647156941df4a43aa0a08308131fb9159412dd372100c07cb2559a5"
+metafile = true
+
+[[files]]
+file = "mods/irons-lib.pw.toml"
+hash = "87d09081497dbb4613b5ae9917f9563df82746c8712fe859951b53a1000f49e2"
+metafile = true
+
+[[files]]
+file = "mods/item-descriptions.pw.toml"
+hash = "0b406ede0f964987984a2f37edb253ae82264ff02da1b16a8be1ee97e92dd9f1"
 metafile = true
 
 [[files]]
