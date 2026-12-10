@@ -1587,6 +1587,7 @@ hash = "687b08f01fcc01cc5c28296109fd1250eb476bb84001f3b3aa14365a5af25e95"
 [[files]]
 file = "config/dynamic_fps.json"
 hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+preserve = true
 
 [[files]]
 file = "config/easyanvils-client.toml"
@@ -1895,6 +1896,7 @@ hash = "e947ec88e0e6fdd6fa94124ed39e190d78ad93d68d8d3d9f9fee2cc98cdc8690"
 [[files]]
 file = "config/fml.toml"
 hash = "7ad71f21512db47ebc63fe0c31714507d249ca718c38599509ef7aa44120f87e"
+preserve = true
 
 [[files]]
 file = "config/framedblocks-client.toml"
@@ -2239,6 +2241,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 [[files]]
 file = "config/iris.properties"
 hash = "199209e3a7e9e7e534baad661ee00caaa7977c2404d7282f4747ee0b5c8aacbe"
+preserve = true
 
 [[files]]
 file = "config/irisSearchSettings.toml"
@@ -2247,6 +2250,7 @@ hash = "d99fbf4650e452dcafe6c2e16b1f7cac9da1b0dfbb49272f682898b09872bdc5"
 [[files]]
 file = "config/ixeris.toml"
 hash = "4be9f3ba8d0087243af3adeb1597f78e24c82ed0b6a440104eaf9d6d8e3386d6"
+preserve = true
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -2275,6 +2279,7 @@ hash = "702acd04d99445bce659d04fcc488e1a98c8a803983c31ae262b0f3a47fdc8d3"
 [[files]]
 file = "config/jei/blacklist.json"
 hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
+preserve = true
 
 [[files]]
 file = "config/jei/client/default/jei-client.ini"
@@ -2299,62 +2304,77 @@ preserve = true
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
 hash = "82ceceb7033ad0314f2d722264c245dcb960b02877a5a7d048aee9c66b6ae78c"
+preserve = true
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
 hash = "e9cf2a5c705d5736c761e4374d7f51a988803634d4cff3c95067d2f709234f8e"
+preserve = true
 
 [[files]]
 file = "config/jei/client/jei-client.ini"
 hash = "ac79ada512769bcba1740e787333c50742c19c8d1c8d92b583460bbf5e0f63ea"
+preserve = true
 
 [[files]]
 file = "config/jei/client/jei-colors.ini"
 hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
+preserve = true
 
 [[files]]
 file = "config/jei/client/jei-debug.ini"
 hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
+preserve = true
 
 [[files]]
 file = "config/jei/client/jei-mod-id-format.ini"
 hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
+preserve = true
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
 hash = "bd7d117a8608cc15db4e4a0847f490811cb6537c65868ca108a806b49c4935c5"
+preserve = true
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
 hash = "6c971a71db490b69c539404474025198daf66541c36068f759aeaa97037ed482"
+preserve = true
 
 [[files]]
 file = "config/jei/ingredient-list-type-sort-order.ini"
 hash = "9be9f5ca14028eda8df857922eea736a3d1e76a85661ba90edae2682eeb0b502"
+preserve = true
 
 [[files]]
 file = "config/jei/jei-client.ini"
 hash = "5a5bb08e2ada92137ce5c63aa851f08b525096c2dd9994e02d9fb3bb366448a2"
+preserve = true
 
 [[files]]
 file = "config/jei/jei-colors.ini"
 hash = "755f199a3868224bdccb2a8ffd8f1a4eb2d96140757f444ba31f8d677a66034f"
+preserve = true
 
 [[files]]
 file = "config/jei/jei-debug.ini"
 hash = "8bb0722d480964720a1500654493b5be225c74f7ff3f94e8658e39db5ab098ad"
+preserve = true
 
 [[files]]
 file = "config/jei/jei-mod-id-format.ini"
 hash = "6a91c09d1cabc1980d90ab102a03ec58c0551213ab16a459b599d768b334d054"
+preserve = true
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
 hash = "7e0d4224c99ae3805511702438731460896fcf06ce02b9b12a8141ca96a9c71d"
+preserve = true
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
 hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
+preserve = true
 
 [[files]]
 file = "config/jeresources-common.toml"
@@ -2710,7 +2730,7 @@ hash = "1059afa25eaee2eff3dda3f852f0cdc26f55173b6524289abd99cc753b154dea"
 
 [[files]]
 file = "config/paxi/datapacks/zz_cogsclouds_tags.zip"
-hash = "8aa007ad859414fa9d0d0eea99dd5e2c5e0cb32b7ae57b212bae817eacb5bcc9"
+hash = "febc8f02e0a98b59ca96349a91383d2af25efad0f2d51917d2ade88336e28163"
 
 [[files]]
 file = "config/paxi/datapacks/zz_larion_height_over_alterna.zip"
@@ -2999,6 +3019,7 @@ hash = "f74306bbab8ba368c630a1c57d730b888cdb0ef1fd58bbb891a649cfb606c6af"
 [[files]]
 file = "config/sodium-extra-options.json"
 hash = "3e45258c3103e16f128a11f421bdd00745ec74c017aa8f60e0610efd6f5f0dbf"
+preserve = true
 
 [[files]]
 file = "config/sodium-extra.properties"
@@ -3015,6 +3036,7 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 [[files]]
 file = "config/sodium-options.json"
 hash = "0e4ce933707829871980a9d5e305a29cf69bc16d7dee33c4388c0d55aec549e1"
+preserve = true
 
 [[files]]
 file = "config/sodiumdynamiclights-client.toml"
@@ -3486,6 +3508,7 @@ hash = "23d7cfe17228b82b5357732273775f5c09466769820fcd2ea10a2a3d7d7a59d0"
 [[files]]
 file = "config/voxy-config.json"
 hash = "5c536ada6103d133f762130e71de53c2072fbd7961d9deea67a67e7db2a48dac"
+preserve = true
 
 [[files]]
 file = "config/vsfluidlink-server.toml"
@@ -4118,66 +4141,82 @@ hash = "862eb44e855b5ff872006933278eaf6c17c04c4cb56c6a90f7e2b1c232a2920b"
 [[files]]
 file = "config/xaero/lib/client.cfg"
 hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+preserve = true
 
 [[files]]
 file = "config/xaero/lib/common.cfg"
 hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+preserve = true
 
 [[files]]
 file = "config/xaero/lib/profiles/default.cfg"
 hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+preserve = true
 
 [[files]]
 file = "config/xaero/lib/server_profiles/default.cfg"
 hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+preserve = true
 
 [[files]]
 file = "config/xaero/minimap/client.cfg"
 hash = "a8b717a5bfbb9e52b89b1402609f2e0f6f1c886bf24aefbf74a9abcdd641c2fb"
+preserve = true
 
 [[files]]
 file = "config/xaero/minimap/common.cfg"
 hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
+preserve = true
 
 [[files]]
 file = "config/xaero/minimap/default_radar_categories_client.json"
 hash = "a4c13e76500473fe8d555225022542d0ef89708c3d885e233dca15f91e437774"
+preserve = true
 
 [[files]]
 file = "config/xaero/minimap/default_radar_categories_server.json"
 hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
+preserve = true
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
 hash = "1060110c84ba7cb942ac8ca19df8e9269e65635857ff072257c808274cd7325d"
+preserve = true
 
 [[files]]
 file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
 hash = "a4c13e76500473fe8d555225022542d0ef89708c3d885e233dca15f91e437774"
+preserve = true
 
 [[files]]
 file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
 hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
+preserve = true
 
 [[files]]
 file = "config/xaero/minimap/server_profiles/default.cfg"
 hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+preserve = true
 
 [[files]]
 file = "config/xaero/world-map/client.cfg"
 hash = "f6f123d453800890e4df04e5cd60185bcb9b0e62c6248c0126eff02c88410ec9"
+preserve = true
 
 [[files]]
 file = "config/xaero/world-map/common.cfg"
 hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
+preserve = true
 
 [[files]]
 file = "config/xaero/world-map/profiles/default.cfg"
 hash = "8024db70aff25640155c38e8ff763a16982e6f5a39981a7ccfa4803bc9bcea1f"
+preserve = true
 
 [[files]]
 file = "config/xaero/world-map/server_profiles/default.cfg"
 hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+preserve = true
 
 [[files]]
 file = "config/xaerohud.txt"
@@ -4240,6 +4279,10 @@ file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
+file = "kubejs/client_scripts/cogs_dragon_balance.js"
+hash = "dd57b18ce61b70e0e7cb6a9696fb87ef43f6d902d218e37ba58f2ca413fd3f04"
+
+[[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
@@ -4258,6 +4301,10 @@ hash = "d3ad2d995d2b5f2141bfc6dc8015cd61214098f51f9e27eb4393057499ab1c98"
 [[files]]
 file = "kubejs/server_scripts/aoca_unify_tags.js"
 hash = "09b20b9523d5a4906d782f355348e45af3c901d21729ff8d4fdc316537aafbf2"
+
+[[files]]
+file = "kubejs/server_scripts/cogs_dragon_balance.js"
+hash = "65cc5cf74e430b3c05442d2acf16b93073214ffc34f2e3320b9efabfdd7d9dd1"
 
 [[files]]
 file = "kubejs/server_scripts/zz_no_stone_tools.js"
@@ -6263,6 +6310,7 @@ metafile = true
 [[files]]
 file = "options.txt"
 hash = "69e54eff82a8daab5ef8cf60001dddd353e6854503e73ede54064dccaacd5687"
+preserve = true
 
 [[files]]
 file = "resourcepacks/AOC_Resources.pw.toml"
@@ -8270,6 +8318,7 @@ hash = "35a3b2806a086fafc76ac7e813ba28d721aa0187d1b3215d32ca62785236cfbd"
 [[files]]
 file = "servers.dat"
 hash = "bbe3df796c4488333dc3da6403ee9db2b5070c346d80e95b214142ad2ed78de5"
+preserve = true
 
 [[files]]
 file = "shaderpacks/BSL_v10.1.8_Clrwl_1.0.5.pw.toml"
@@ -8284,6 +8333,7 @@ metafile = true
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.9.3.zip.txt"
 hash = "1b04f8f33c9ff225f1bb32dbd20e02be83119c7fb4f4fc36d8900050142afbae"
+preserve = true
 
 [[files]]
 file = "shaderpacks/bliss-shader-Bliss_v2.1.2__Chocapic13_Shaders_edit_.pw.toml"
@@ -8309,16 +8359,19 @@ metafile = true
 file = "shaderpacks/f-BSL_v10.1.8_Clrwl_1.0.5.zip.pw.toml"
 hash = "c139d2438ac28319c5728222d1b03880dc3e857e15e6fe4cfc5a2c2f993547a9"
 metafile = true
+preserve = true
 
 [[files]]
 file = "shaderpacks/f-ComplementaryReimagined_r5.9.3_EuphoriaPatches_1.10.5.pw.toml"
 hash = "29de10a7f228911d2c7870fa3f2a88a432ccbba0bfa61dcb73d926408637c217"
 metafile = true
+preserve = true
 
 [[files]]
 file = "shaderpacks/f-ComplementaryUnbound_r5.9.3_EuphoriaPatches_1.10.5.pw.toml"
 hash = "c89bd9e1182ba964e45f7ea3128e58ae396312ebe045009ae373533d1d0450c9"
 metafile = true
+preserve = true
 
 [[files]]
 file = "shaderpacks/photon-shader-photon_v1.3b.pw.toml"
@@ -8333,10 +8386,12 @@ metafile = true
 [[files]]
 file = "shaderpacks/photon_v1.3b.zip.txt"
 hash = "1e372af4b6926664e978290c8d5a4563a3b84744317021f7b1fb0566f25b7d6f"
+preserve = true
 
 [[files]]
 file = "shaderpacks/photon_v1.4.zip.txt"
 hash = "5d92ff027fb68782a72661535deadc8672b82be609e941c781a28f51837d6dfa"
+preserve = true
 
 [[files]]
 file = "shaderpacks/nostalgia-shader.pw.toml"

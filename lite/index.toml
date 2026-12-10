@@ -1902,7 +1902,7 @@ hash = "1059afa25eaee2eff3dda3f852f0cdc26f55173b6524289abd99cc753b154dea"
 
 [[files]]
 file = "config/paxi/datapacks/zz_cogsclouds_tags.zip"
-hash = "8aa007ad859414fa9d0d0eea99dd5e2c5e0cb32b7ae57b212bae817eacb5bcc9"
+hash = "febc8f02e0a98b59ca96349a91383d2af25efad0f2d51917d2ade88336e28163"
 
 [[files]]
 file = "config/paxi/datapacks/zz_larion_height_over_alterna.zip"
@@ -2720,6 +2720,10 @@ file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
+file = "kubejs/client_scripts/cogs_dragon_balance.js"
+hash = "dd57b18ce61b70e0e7cb6a9696fb87ef43f6d902d218e37ba58f2ca413fd3f04"
+
+[[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
@@ -2738,6 +2742,10 @@ hash = "190e7ee91545377ad9e15685984518ce9c800c5f659a4f0705f1a6b4394945ff"
 [[files]]
 file = "kubejs/server_scripts/aoca_unify_tags.js"
 hash = "09b20b9523d5a4906d782f355348e45af3c901d21729ff8d4fdc316537aafbf2"
+
+[[files]]
+file = "kubejs/server_scripts/cogs_dragon_balance.js"
+hash = "65cc5cf74e430b3c05442d2acf16b93073214ffc34f2e3320b9efabfdd7d9dd1"
 
 [[files]]
 file = "kubejs/server_scripts/zz_no_stone_tools.js"
