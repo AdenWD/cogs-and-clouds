@@ -2748,6 +2748,10 @@ file = "kubejs/server_scripts/cogs_dragon_balance.js"
 hash = "65cc5cf74e430b3c05442d2acf16b93073214ffc34f2e3320b9efabfdd7d9dd1"
 
 [[files]]
+file = "kubejs/server_scripts/cogs_less_rain.js"
+hash = "dbd1690cbc80607734cdf54fafec12192088cc793fde9ff0bd76c3a22a040367"
+
+[[files]]
 file = "kubejs/server_scripts/zz_no_stone_tools.js"
 hash = "76b9163533157220d5e35664220111dba7112df684702e56068ff28a9d2e527b"
 
