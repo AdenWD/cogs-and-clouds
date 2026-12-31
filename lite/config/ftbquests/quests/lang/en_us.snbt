@@ -2197,4 +2197,369 @@
 		"Fill every dragon's entry in the Book of Dragons."
 	]
 	quest.2A82A54491E9F606.title: "&6Dragon Master"
+	chapter.64AC7AB052BC64DB.title: "&2Archie's Dinosaurs"
+	quest.3AD92AC5F78EDDD0.quest_desc: [
+		"Seven kinds of dinosaur survived by hiding in the wildest places of every dimension."
+		"They are about as rare as dragons here, so finding one is an event. Bring food for it, not just a weapon."
+	]
+	quest.3AD92AC5F78EDDD0.title: "Prehistoric World"
+	quest.108947EB30C26A8F.quest_desc: [
+		"A book, cobblestone and kelp. It fills with stamps as you discover, tame and breed each species, and it covers how each one is tamed."
+	]
+	quest.54A8FA6375181785.quest_desc: [
+		"Archie turns up near players in dinosaur territory. He can follow you, tell you where each species hides, and trade materials and eggs."
+	]
+	quest.54A8FA6375181785.title: "Meet Archie"
+	quest.69335ED29C01B3A9.quest_desc: [
+		"Found where amber meteors landed. Look for craters in land nobody has explored yet. Archie buys it."
+	]
+	quest.7DE39E61E97780FC.quest_desc: [
+		"Lush Caves. It passes for a mossy boulder until it moves."
+	]
+	quest.7DE39E61E97780FC.title: "&aSpot a Lushsaur"
+	quest.601B775480EE675A.quest_desc: [
+		"It eats glow berries."
+	]
+	quest.601B775480EE675A.title: "Tame a Lushsaur"
+	quest.5E15C787043A0523.quest_desc: [
+		"A trophy from the Lushsaur. It also crafts the matching armor set and its totem."
+	]
+	quest.72095E8F6A285AE9.title: "Lush Mace"
+	quest.5D94783CA3947111.quest_desc: [
+		"Jungles. It is big enough to see from far away."
+	]
+	quest.5D94783CA3947111.title: "&2Spot a Therimoss"
+	quest.16FB7E7B67E44062.quest_desc: [
+		"It has a sweet tooth for melons. Check the guidebook: it wants something really big."
+	]
+	quest.16FB7E7B67E44062.title: "Tame a Therimoss"
+	quest.4E9F45FCF177D237.quest_desc: [
+		"A trophy from the Therimoss. It also crafts the matching armor set and its totem."
+	]
+	quest.46CE1935A1C80650.title: "Theri Claws"
+	quest.2C2CD0A076E017F9.quest_desc: [
+		"Warm oceans. Look for bubbles rising from the sand. Its nests only appear in newly explored ocean."
+	]
+	quest.2C2CD0A076E017F9.title: "&bSpot a Coralosaur"
+	quest.2878C859FBD93FB3.quest_desc: [
+		"It eats Coral Stew: a bowl with tube, bubble and fire coral."
+	]
+	quest.2878C859FBD93FB3.title: "Tame a Coralosaur"
+	quest.69722631E743561B.quest_desc: [
+		"A trophy from the Coralosaur. It also crafts the matching armor set and its totem."
+	]
+	quest.5A3C78557B9E8DA0.title: "Coral Diver"
+	quest.231ED9351893E969.quest_desc: [
+		"The Nether, in crimson forests and soul sand valleys."
+	]
+	quest.231ED9351893E969.title: "&cSpot an Obsidiceratops"
+	quest.1F88EA56E856E20A.quest_desc: [
+		"It eats magma blocks."
+	]
+	quest.1F88EA56E856E20A.title: "Tame an Obsidiceratops"
+	quest.15BF7BD113E36EEB.quest_desc: [
+		"A trophy from the Obsidiceratops. It also crafts the matching armor set and its totem."
+	]
+	quest.585D91D4A91306DC.title: "Call Your Herd"
+	quest.6B846BC1202FE095.quest_desc: [
+		"The outer End islands, in small flocks."
+	]
+	quest.6B846BC1202FE095.title: "&dSpot a Chorusoatl"
+	quest.2014380FD47E1A68.quest_desc: [
+		"It eats chorus fruit."
+	]
+	quest.2014380FD47E1A68.title: "Tame a Chorusoatl"
+	quest.2BCE24144DE65398.quest_desc: [
+		"A trophy from the Chorusoatl. It also crafts the matching armor set and its totem."
+	]
+	quest.50B9D6DF55007404.title: "Chorus Scythe"
+	quest.319803097222A299.quest_desc: [
+		"The Deep Dark. They rarely hunt alone."
+	]
+	quest.319803097222A299.title: "&3Spot a Sculkraptor"
+	quest.22FEA54CC78C7424.quest_desc: [
+		"Read its guidebook page before you try this one."
+	]
+	quest.22FEA54CC78C7424.title: "Tame a Sculkraptor"
+	quest.2407AF55ADD6003D.quest_desc: [
+		"A trophy from the Sculkraptor. It also crafts the matching armor set and its totem."
+	]
+	quest.5367DEBC9D535DFB.title: "Rib Bow"
+	quest.74EBED4A1DC1872F.quest_desc: [
+		"The final boss. Go to an Ancient City and bait it with its favorite snack: a Warden."
+	]
+	quest.74EBED4A1DC1872F.title: "&4&lSculksaur"
+	quest.1CACEB1DA5E94C07.quest_desc: [
+		"Marks targets so that sculk mobs turn on them."
+	]
+	chapter.5654737C8452AA67.title: "&6Iron's Artifice"
+	quest.5EDA43303D9CC55E.quest_desc: [
+		"Hand-made firearms with sockets for modifiers. Start with powder and work up to clockwork."
+	]
+	quest.5EDA43303D9CC55E.title: "Powder and Shot"
+	quest.1588725021DD8637.quest_desc: [
+		"Charcoal and redstone."
+	]
+	quest.54057F2A11828E62.quest_desc: [
+		"Copper and blackpowder."
+	]
+	quest.2057B8CD852F5CEF.quest_desc: [
+		"Your first gun: iron, a log, blackpowder, and flint and steel."
+	]
+	quest.37BB62BB18D8B0FD.quest_desc: [
+		"Fire any gun."
+	]
+	quest.37BB62BB18D8B0FD.title: "First Shot"
+	quest.17DC93D6F8D314FF.quest_desc: [
+		"Copper and blackpowder. Needed for better guns and many modifiers."
+	]
+	quest.6971C8593D6F2961.quest_desc: [
+		"Short range, wide spread."
+	]
+	quest.2AA4DE85C4233834.quest_desc: [
+		"Fit a modifier to a gun."
+	]
+	quest.2AA4DE85C4233834.title: "Artificer"
+	quest.1A3BD92DC29B41BF.quest_desc: [
+		"Mechanical parts and a spyglass."
+	]
+	quest.3D86FDA6BC17746B.quest_desc: [
+		"Fill every slot on one gun."
+	]
+	quest.3D86FDA6BC17746B.title: "Fully Loaded"
+	quest.18F27C0827A91988.quest_desc: [
+		"Gold, redstone and mechanical components."
+	]
+	quest.4B35E2BF45EBEA7D.quest_desc: [
+		"Seven sockets."
+	]
+	quest.69F1D79C72330294.quest_desc: [
+		"Needs netherite."
+	]
+	quest.4E4563ED6662EE8B.quest_desc: [
+		"Deal at least 20 damage from 100 blocks away."
+	]
+	quest.4E4563ED6662EE8B.title: "Professionals Have Standards"
+	quest.420DF3B78E7513A0.quest_desc: [
+		"Own every gun."
+	]
+	quest.420DF3B78E7513A0.title: "&6The Whole Arsenal"
+	chapter.1D6DA0EA7EEAFBA5.title: "&8Armored Hulls"
+	quest.6974F5AB11554EBD.quest_desc: [
+		"ARCON adds real armor for ships and vehicles, from steel plate to composites, plus the ores and the furnace to make it."
+	]
+	quest.6974F5AB11554EBD.title: "Heavy Metal"
+	quest.385AC65E4944F6A0.quest_desc: [
+		"Mix clay, sand, powdered obsidian and water into a compound, then compact it."
+	]
+	quest.64750913814D6FE4.quest_desc: [
+		"Compact refractory bricks with an iron sheet."
+	]
+	quest.55C1A94151D8E360.quest_desc: [
+		"The casing for the Industrial Furnace. Use Mechanical Crafters."
+	]
+	quest.16E6FDEE1D5580E1.quest_desc: [
+		"Bake charcoal in the Industrial Furnace."
+	]
+	quest.2545625A95257A1A.quest_desc: [
+		"From chromite ore, underground."
+	]
+	quest.2654B4E546BDA3BC.quest_desc: [
+		"From manganese ore, underground."
+	]
+	quest.1CF72B3742A760F6.quest_desc: [
+		"Ferrochrome, ferromanganese, coke and more, in the Industrial Furnace."
+	]
+	quest.291802880727B07E.quest_desc: [
+		"Compact ingots into a slab, then run it through sequenced assembly."
+	]
+	quest.5EC6443E592C5A63.quest_desc: [
+		"For the crew."
+	]
+	chapter.2ED6413B0B035CFA.title: "&3Flight Controls"
+	quest.3FDFD56BDD3E4E42.quest_desc: [
+		"Controls, bearings and gear for anything that flies."
+	]
+	quest.3FDFD56BDD3E4E42.title: "Take the Helm"
+	quest.6992A5FAD0E3F98E.quest_desc: [
+		"A small console. Controls are modules that you fit to it."
+	]
+	quest.7E9F10E05FD66D87.quest_desc: [
+		"The full-size console."
+	]
+	quest.334128F10D8272FF.quest_desc: [
+		"A linked controller with far more inputs. It can also read a gamepad."
+	]
+	quest.5F5E0968B2C4F433.quest_desc: [
+		"Wing flaps without the bulk."
+	]
+	quest.1D26003002043958.quest_desc: [
+		"Carries rotation between parts that move against each other."
+	]
+	quest.6BD036ADB985EA5E.quest_desc: [
+		"Throw a line to another ship."
+	]
+	quest.79B0548AB68357E9.quest_desc: [
+		"The version that bolts to your ship."
+	]
+	quest.7A80E7FC1E8E4A80.quest_desc: [
+		"Your own pair of flapping wings. Built with Mechanical Crafters."
+	]
+	chapter.25D422F65284D7C6.title: "&ePipe Organs"
+	quest.7193207B3618D3B2.quest_desc: [
+		"Build a playable organ, one rank of pipes at a time."
+	]
+	quest.7193207B3618D3B2.title: "The King of Instruments"
+	quest.24123335FE24C39A.quest_desc: [
+		"Every pipe starts here: copper and a fluid pipe."
+	]
+	quest.4F8C89737E90383A.quest_desc: [
+		"Pipes stand on the windchest."
+	]
+	quest.35584EA57010580C.quest_desc: [
+		"Connects a keyboard to the organ."
+	]
+	quest.2D557BE8A44DFA7F.quest_desc: [
+		"The classic organ sound."
+	]
+	quest.5D78060A04E86676.quest_desc: [
+		"A soft wooden stop, made with spruce."
+	]
+	quest.2160DEECA75368C9.quest_desc: [
+		"The deep end, made with dark oak."
+	]
+	quest.5F1474E8F5D8AA6D.quest_desc: [
+		"The high end."
+	]
+	quest.57A9E597E21D07F4.quest_desc: [
+		"Press a brass nugget."
+	]
+	quest.5756F9CED7CB641E.quest_desc: [
+		"Reed pipes need sequenced assembly."
+	]
+	quest.7B125035AD6406F8.quest_desc: [
+		"Punch music onto a paper roll."
+	]
+	quest.108F8C0A39F5365F.quest_desc: [
+		"Plays a punched roll, so the organ plays itself."
+	]
+	quest.4446DA8C63714A79.quest_desc: [
+		"The loudest rank, made from a trompette."
+	]
+	quest.4446DA8C63714A79.title: "&eFull Organ"
+	chapter.551DAE1E2741A440.title: "&9Factory Extras"
+	quest.6519E2C6C3FB5CB9.quest_desc: [
+		"Extra machines for Create factories, and a navigator for your railway."
+	]
+	quest.6519E2C6C3FB5CB9.title: "Bigger, Faster, Neater"
+	quest.1DBC6EE4F50C2DA0.quest_desc: [
+		"Catalyst sails set what a fan does without a block in front of it. There is one for each kind of processing."
+	]
+	quest.5ED798C2501F718E.quest_desc: [
+		"Superheated processing. Handy for ancient debris."
+	]
+	quest.190E90A00236BD64.quest_desc: [
+		"Use zinc on a copper casing."
+	]
+	quest.368F31F80B038D08.quest_desc: [
+		"A speedometer and stressometer in one."
+	]
+	quest.51E423C90CB55774.quest_desc: [
+		"A potato cannon that guards for you."
+	]
+	quest.7649CFB006230219.quest_desc: [
+		"Looks up train connections between your stations."
+	]
+	quest.1EE01CB3F3FAF7EB.quest_desc: [
+		"Departure boards."
+	]
+	quest.1654057A4FCCBC37.quest_desc: [
+		"Turns plant scraps into compost."
+	]
+	quest.42B1D777977EE154.quest_desc: [
+		"Grows crops, flowers and trees in one block. Most crops need water and saplings need compost."
+	]
+	chapter.13609164BABF4527.title: "&5The Winery"
+	quest.667A076CB3AEAD73.quest_desc: [
+		"Grapes grow wild. A press, a cellar and some patience do the rest."
+	]
+	quest.667A076CB3AEAD73.title: "In Vino Veritas"
+	quest.5734C8B95719DC44.quest_desc: [
+		"Look for wild bushes in plains and forests."
+	]
+	quest.10B572B04BBE02F8.quest_desc: [
+		"Look for wild bushes in plains and forests."
+	]
+	quest.697447758DC3066F.quest_desc: [
+		"Turns pomace into wine."
+	]
+	quest.1315AC66165D9CAA.quest_desc: [
+		"Press red grapes in a basin."
+	]
+	quest.544C831E8E80C856.quest_desc: [
+		"Press white grapes in a basin."
+	]
+	quest.5787D05CD63CA68A.quest_desc: [
+		"Made from apples."
+	]
+	chapter.794C56C16DC3CDF0.title: "&aPacks and Belts"
+	quest.1AD96B8932FA9595.quest_desc: [
+		"Backpacks, tool belts and quivers go in their own slots and take upgrades."
+		"One warning: a dragon will not carry you properly while you wear a backpack."
+	]
+	quest.1AD96B8932FA9595.title: "Carry More"
+	quest.443095B4BB913EFB.quest_desc: [
+		"A chest, wool and string."
+	]
+	quest.792F873E806C5497.quest_desc: [
+		"Dragon breath, an echo shard, a nether star, netherite and obsidian."
+	]
+	chapter.67EEB11027DEF7CA.title: "&bCaves and Curiosities"
+	quest.5242BF9F47925FFC.quest_desc: [
+		"Things to find, study and ride along the way."
+	]
+	quest.5242BF9F47925FFC.title: "The Naturalist"
+	quest.7D86C34E9E3F2809.quest_desc: [
+		"Scan the creatures and blocks you meet to fill it in."
+	]
+	quest.3D1573AD6D9B5307.quest_desc: [
+		"Scan something new."
+	]
+	quest.3D1573AD6D9B5307.title: "First Discovery"
+	quest.49CAAEBBB32834B3.quest_desc: [
+		"Scans while you hold it up or wear it."
+	]
+	quest.7C9BFE269EADEC69.quest_desc: [
+		"Complete the animals category."
+	]
+	quest.7C9BFE269EADEC69.title: "Animal Expert"
+	quest.326CFCA86C037D1D.quest_desc: [
+		"Complete the monsters category."
+	]
+	quest.326CFCA86C037D1D.title: "Monster Hunter"
+	quest.1F432E42BCCA395F.quest_desc: [
+		"Find the Frosted Caves."
+	]
+	quest.1F432E42BCCA395F.title: "&bFrosted Caves"
+	quest.73333B49BA78B557.quest_desc: [
+		"Mine Enchanted Ice."
+	]
+	quest.73333B49BA78B557.title: "Breaking the Ice"
+	quest.777ACEF3DEF65916.quest_desc: [
+		"Find the Lost Caves, deep under sand."
+	]
+	quest.777ACEF3DEF65916.title: "&6Lost Caves"
+	quest.3D3FA2043F6FCAFC.quest_desc: [
+		"Survive a sandstorm in the Lost Caves."
+	]
+	quest.3D3FA2043F6FCAFC.title: "Sandblasted"
+	quest.30E4F15D413DAFE4.quest_desc: [
+		"A book, amethyst and deepslate. Research scraps restore its pages."
+	]
+	quest.3D758E265117D2B7.quest_desc: [
+		"A goat horn and copper. Use it to call your horse."
+	]
+	quest.1A7D18C1D4815970.quest_desc: [
+		"Bigger boats exist for most kinds of wood."
+	]
 }

@@ -1,0 +1,268 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fg_packs"
+	group: "24C2771116E58928"
+	icon: {
+		id: "betterinventory:backpack_1"
+	}
+	id: "794C56C16DC3CDF0"
+	images: [ ]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1AD96B8932FA9595"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "2CD4878E36727DE4"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1AD96B8932FA9595"]
+			id: "443095B4BB913EFB"
+			rewards: [{
+				id: "1890B2E97DF86D4C"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "76D0D75FA8CC50F5"
+				item: { count: 1, id: "betterinventory:backpack_1" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["443095B4BB913EFB"]
+			id: "2E47E53A9EAE27E7"
+			rewards: [{
+				id: "12303AF3492C561C"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "15D4B769FC92611E"
+				item: { count: 1, id: "betterinventory:backpack_2" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2E47E53A9EAE27E7"]
+			id: "4F691456BFAF9530"
+			rewards: [{
+				id: "7D6565F592E8F516"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "1FF1D6D969703326"
+				item: { count: 1, id: "betterinventory:backpack_3" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4F691456BFAF9530"]
+			id: "21B7D3691FB9A396"
+			rewards: [{
+				id: "70D14987C700931B"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			tasks: [{
+				id: "3A171AF9865B2FE5"
+				item: { count: 1, id: "betterinventory:backpack_4" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["21B7D3691FB9A396"]
+			id: "792F873E806C5497"
+			rewards: [{
+				id: "6123434C113D0D0F"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "24A7392F23E816F6"
+				item: { count: 1, id: "betterinventory:backpack_5" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1AD96B8932FA9595"]
+			id: "195C20FA4BF2ABCE"
+			rewards: [{
+				id: "1C571BDCF9CEE81F"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "5A2DC4B8F0035006"
+				item: { count: 1, id: "betterinventory:tool_belt_1" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["195C20FA4BF2ABCE"]
+			id: "362469D99C2646D9"
+			rewards: [{
+				id: "15B215CF0D79C600"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "15616C40495A0513"
+				item: { count: 1, id: "betterinventory:tool_belt_2" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["362469D99C2646D9"]
+			id: "30FE1EC3B3C16C24"
+			rewards: [{
+				id: "1AF6F93D86C31C05"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "5B43D138CF66C0D8"
+				item: { count: 1, id: "betterinventory:tool_belt_3" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1AD96B8932FA9595"]
+			id: "275FDF85859C0F72"
+			rewards: [{
+				id: "6EB24FAB82BC44A1"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "182AE39ADFB04249"
+				item: { count: 1, id: "betterinventory:quiver_1" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["275FDF85859C0F72"]
+			id: "2CE7DF577AE0A5E2"
+			rewards: [{
+				id: "51428466B2B67535"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "6CA14C465B3AC950"
+				item: { count: 1, id: "betterinventory:quiver_2" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2CE7DF577AE0A5E2"]
+			id: "65C4CE0104EA9D9D"
+			rewards: [{
+				id: "22092702D8758683"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "3CB0821C1E748F58"
+				item: { count: 1, id: "betterinventory:quiver_3" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["443095B4BB913EFB"]
+			id: "783AD04A1069125D"
+			rewards: [{
+				id: "103EB91A783C4579"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "1F055F2B2E5962EF"
+				item: { count: 1, id: "betterinventory:upgrade_magnet" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["443095B4BB913EFB"]
+			id: "67839A297992082C"
+			rewards: [{
+				id: "78F74FF5C0853C50"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "1E41508E681D48E3"
+				item: { count: 1, id: "betterinventory:upgrade_feeding" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["443095B4BB913EFB"]
+			id: "4C9D97CC74E4D6FA"
+			rewards: [{
+				id: "430F621CE2E047BB"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "171A376863E892D0"
+				item: { count: 1, id: "betterinventory:crafting_upgrade" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["443095B4BB913EFB"]
+			id: "164276A49C2041BD"
+			rewards: [{
+				id: "7C43EA7852438C74"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "485750328958B3AE"
+				item: { count: 1, id: "betterinventory:stack_upgrade_1" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+	]
+}

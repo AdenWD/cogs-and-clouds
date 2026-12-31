@@ -1999,6 +1999,14 @@ file = "config/ftbquests/quests/chapters/fg_cooking.snbt"
 hash = "0863ba2953a84515b0a51e3a990b783c4a47b39609295391b68129b0b317cc8c"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/fg_curious.snbt"
+hash = "413fa6cbbce1beb21afdf93fda5306d4c6e80d613c3edb524d77b0e185528d7e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/fg_dinos.snbt"
+hash = "306a81dd19dadf9ce0813ea0f2c13322a8943938185cfe0b5903150fcc54e58f"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/fg_dragons.snbt"
 hash = "52121b564906b04ea4441b76774e5136f62aae80b1e29e8574a73d805f076807"
 
@@ -2019,6 +2027,10 @@ file = "config/ftbquests/quests/chapters/fg_nature.snbt"
 hash = "fe233ef96bab19a5f6f4bef5ea7dd5ad0dc2a721b72b3b7a6eb4ddded19a9bb3"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/fg_packs.snbt"
+hash = "e6cc21b105eb3c4302da9c8ae0f9f910f7cabf46b30d213cc9d6b9346dcc8f2c"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/fg_start.snbt"
 hash = "9195dc1dbd1145ad805a0594e140b303b21b7e4fe5f3cf611188b2b49218507e"
 
@@ -2033,6 +2045,10 @@ hash = "dc5cf2349ad0d6f5aa57fec7503de0738bd8170524b01b610b06c2b0dd662c93"
 [[files]]
 file = "config/ftbquests/quests/chapters/fg_war.snbt"
 hash = "7605426c1a9554508960b6a3cc22a54570c740caf168181b614178f5f5a7ea21"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/fg_winery.snbt"
+hash = "0bd786a017b440084feee6ea83b8fbb35d64f409a9e4d8b56f43640fd28d6831"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fun_additions.snbt"
@@ -2075,16 +2091,36 @@ file = "config/ftbquests/quests/chapters/welcome.snbt"
 hash = "70fb8b31ea64307d341fe5c852844faada71b109bfa553ab191b855981d610ab"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/ws_arcon.snbt"
+hash = "191d20cf2a7aae56e74fafe380536c13deede3ff273168df8f022080ccf04553"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/ws_arsenal.snbt"
 hash = "b6daa6635aef11356b7a1621547f15b975f358e1eb6e6869ffee30cc20b0f254"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ws_artifice.snbt"
+hash = "3cd7f90d1573758f5d2aae4ccbb6db42352a21387e7b02ee8a463eea21401c98"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ws_build.snbt"
 hash = "0ce606e3c38b13e3c7cc87c8ae91c483e3146bf5e23d2c0f015c3f232fbb154c"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/ws_controls.snbt"
+hash = "19e3220fd2d2b03f8cc7b57687a2fa517593fdca893d5d63e43c290b6e79b107"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/ws_cosmo.snbt"
 hash = "d0d112f76aa3f593b8d4bf5f7d4aa51a2fe82c0aeb188ddb2e5c9ac32eb84a09"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ws_factory.snbt"
+hash = "3992c08c0894db9d77c8d48aa7abe6607e15f7a265bfe2447f9bd17f128d203b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ws_organs.snbt"
+hash = "bdedd92ff9ee167689a195e05a65aabd09d6ae01e24313933d6c0d2e363580a0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ws_rail.snbt"
@@ -2108,7 +2144,7 @@ hash = "ae5c48e6bc5c421dcd959e43ec3b766d52808a433bae081c3a6436d15f5b4df2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "ec5fa2889b6b02f9f9eff1412ec3cfbdfed49529287448c67e897d7770662b28"
+hash = "8202c0e82c60caefafe8809e35a8b247efa10a48106172bd3170f69cbf77e9be"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
@@ -2721,6 +2757,10 @@ file = "config/paxi/datapacks/zz_alterna_loot_fix.zip"
 hash = "21091da0f17ba129f9631c6693ad6ecd54328ec7fb23da21de5c542c9fb1b867"
 
 [[files]]
+file = "config/paxi/datapacks/zz_cogs_dinos.zip"
+hash = "43f285a23091d14a0686809168135eb9d8bef4dc1a497fc87d120ccc03f0c48a"
+
+[[files]]
 file = "config/paxi/datapacks/zz_cogs_recipes.zip"
 hash = "71b3fc2e33a5b590ab845329f02f2451b28fd98f6ed26ff7c86cabbfafdfb51a"
 
@@ -2806,7 +2846,7 @@ hash = "d6bb1dee26ee4324ba3aca5c4f7fbe6f941d65f25c8d368e41b6b1ff210d4e95"
 
 [[files]]
 file = "config/punchy/punchy_config.json"
-hash = "13fc99099b1d0b982c5de557f046613f8ab978f3a0fa0d32ffeb8c63c0d6b5e1"
+hash = "8ef9287ae76f60864a34136b6dea149e39373277e1a03fbba6b3b6817ffa4f4e"
 
 [[files]]
 file = "config/punchy/triggerable-keybindings.json"
@@ -4279,6 +4319,10 @@ file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
+file = "kubejs/assets/thaumaturge/lang/en_us.json"
+hash = "aa6d7b14bb6237237d6be34461332e1967ff252df19e0db6beb930de8a6b2717"
+
+[[files]]
 file = "kubejs/client_scripts/cogs_dragon_balance.js"
 hash = "dd57b18ce61b70e0e7cb6a9696fb87ef43f6d902d218e37ba58f2ca413fd3f04"
 
@@ -4301,6 +4345,10 @@ hash = "d3ad2d995d2b5f2141bfc6dc8015cd61214098f51f9e27eb4393057499ab1c98"
 [[files]]
 file = "kubejs/server_scripts/aoca_unify_tags.js"
 hash = "09b20b9523d5a4906d782f355348e45af3c901d21729ff8d4fdc316537aafbf2"
+
+[[files]]
+file = "kubejs/server_scripts/cogs_dino_spawns.js"
+hash = "355b7edc84f5e5e11871d451a58fa624f8908b76a5bcbcfb8d323e5d5488d8f7"
 
 [[files]]
 file = "kubejs/server_scripts/cogs_dragon_balance.js"
@@ -4469,6 +4517,11 @@ metafile = true
 [[files]]
 file = "mods/arcon-1.05-prerelease-2.19.pw.toml"
 hash = "ed17ae180020922f7a322d51c2fcfb29ee984ada6e771f9138d334ecc1bd93d4"
+metafile = true
+
+[[files]]
+file = "mods/astemirlib_re-1.21.1-forge-1.5.1-SNAPSHOT.pw.toml"
+hash = "32d7c1dedb38d191c4210baeae9bdb695e73638924a7cc71a5b66701c2abb5db"
 metafile = true
 
 [[files]]
@@ -5169,6 +5222,11 @@ metafile = true
 [[files]]
 file = "mods/easy-anvils.pw.toml"
 hash = "3a6153dd8eb3ae00eca980055f439f9bd1f6b488ceb683293379f88c94973d4a"
+metafile = true
+
+[[files]]
+file = "mods/ec_ad-neoforge-1.21.1-1.0.10.pw.toml"
+hash = "931bcb6a883aaa6f834a8cf4a98343d894ae6c8450304d9dd7ce90324e15b379"
 metafile = true
 
 [[files]]
@@ -5917,6 +5975,11 @@ hash = "bb60f53b7b1991ef341c57e2332719e1cebc86d72f17d635f1477a3b4b6c9ae1"
 metafile = true
 
 [[files]]
+file = "mods/renderscale-disabled.pw.toml"
+hash = "7e7ad4badf6dfcd407e5397e21fa56b75badf1f706af4080c521a26e398a9117"
+metafile = true
+
+[[files]]
 file = "mods/resource-pack-overrides.pw.toml"
 hash = "d199bec0d310cacaa8e9875b54f64ba07ea204c199ccd14533121c1da36ab9dd"
 metafile = true
@@ -6494,6 +6557,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/rainbows-foliage-rainbows-foliage-polytone-edition-v2.0.pw.toml"
 hash = "79b590a1461b5610ef79b171722defc7418d55ad4a7bd4cf7c6448cd502fac2c"
+metafile = true
+
+[[files]]
+file = "resourcepacks/rappenems-reforge.pw.toml"
+hash = "46e5909732e57dcefac56d510b440e60320486579ba88db8425fe83ff9784345"
 metafile = true
 
 [[files]]
@@ -8378,6 +8446,11 @@ metafile = true
 preserve = true
 
 [[files]]
+file = "shaderpacks/nostalgia-shader.pw.toml"
+hash = "c889cdbd8131aabcdb3f7e16bec343d877025a0862b4c033d4a95febca21d187"
+metafile = true
+
+[[files]]
 file = "shaderpacks/photon-shader-photon_v1.3b.pw.toml"
 hash = "97f676ebcebb4821ce73d502aa8222e2d9db3322bd12ff39c3456e5b6f801d53"
 metafile = true
@@ -8398,21 +8471,7 @@ hash = "5d92ff027fb68782a72661535deadc8672b82be609e941c781a28f51837d6dfa"
 preserve = true
 
 [[files]]
-file = "shaderpacks/nostalgia-shader.pw.toml"
-hash = "c889cdbd8131aabcdb3f7e16bec343d877025a0862b4c033d4a95febca21d187"
-metafile = true
-
-[[files]]
 file = "shaderpacks/sildurs-vibrant-shaders.pw.toml"
 hash = "d98e7973e77cd40178437d0eda9be19b23fb81c4fad4de960c62ead59380edcf"
 metafile = true
 
-[[files]]
-file = "mods/renderscale-disabled.pw.toml"
-hash = "7e7ad4badf6dfcd407e5397e21fa56b75badf1f706af4080c521a26e398a9117"
-metafile = true
-
-[[files]]
-file = "resourcepacks/rappenems-reforge.pw.toml"
-hash = "46e5909732e57dcefac56d510b440e60320486579ba88db8425fe83ff9784345"
-metafile = true

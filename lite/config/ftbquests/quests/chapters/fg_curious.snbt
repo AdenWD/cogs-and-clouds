@@ -1,0 +1,241 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fg_curious"
+	group: "24C2771116E58928"
+	icon: {
+		id: "fieldguide:field_guide"
+	}
+	id: "67EEB11027DEF7CA"
+	images: [ ]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5242BF9F47925FFC"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "3E3A0A38069210E3"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5242BF9F47925FFC"]
+			id: "7D86C34E9E3F2809"
+			rewards: [{
+				id: "674F53F0999AF625"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "6E9D4BB28A96912F"
+				item: { count: 1, id: "fieldguide:field_guide" }
+				type: "item"
+			}]
+			x: -5.062d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7D86C34E9E3F2809"]
+			id: "3D1573AD6D9B5307"
+			rewards: [{
+				id: "4C4DB469B9009745"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				advancement: "fieldguide:first_discovery"
+				criterion: ""
+				id: "5E1DB44C18AE864B"
+				type: "advancement"
+			}]
+			x: -6.188d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7D86C34E9E3F2809"]
+			id: "49CAAEBBB32834B3"
+			rewards: [{
+				id: "48A5FD41C9E8D93E"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "4681945AD31B6969"
+				item: { count: 1, id: "fieldguide:lens" }
+				type: "item"
+			}]
+			x: -3.938d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3D1573AD6D9B5307"]
+			id: "7C9BFE269EADEC69"
+			rewards: [{
+				id: "4E96731338297B5A"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			tasks: [{
+				advancement: "fieldguide:animal_expert"
+				criterion: ""
+				id: "281FECCF3EC03CA1"
+				type: "advancement"
+			}]
+			x: -6.938d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3D1573AD6D9B5307"]
+			id: "326CFCA86C037D1D"
+			rewards: [{
+				id: "69F7380365ED4268"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			tasks: [{
+				advancement: "fieldguide:monster_hunter"
+				criterion: ""
+				id: "5C46EA4A2788DAD8"
+				type: "advancement"
+			}]
+			x: -5.438d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5242BF9F47925FFC"]
+			id: "1F432E42BCCA395F"
+			rewards: [{
+				id: "412D1182B241CA74"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				advancement: "yungscavebiomes:frosted_caves"
+				criterion: ""
+				id: "5F9D70BEF7A3F915"
+				type: "advancement"
+			}]
+			x: -2.438d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1F432E42BCCA395F"]
+			id: "73333B49BA78B557"
+			rewards: [{
+				id: "19A1858C2F99B05A"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				advancement: "yungscavebiomes:mine_enchanted_ice"
+				criterion: ""
+				id: "639E0090C29980A3"
+				type: "advancement"
+			}]
+			x: -2.438d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5242BF9F47925FFC"]
+			id: "777ACEF3DEF65916"
+			rewards: [{
+				id: "24ED6A4E4327167A"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				advancement: "yungscavebiomes:lost_caves"
+				criterion: ""
+				id: "65853D29B9F7968F"
+				type: "advancement"
+			}]
+			x: -0.188d
+			y: 1.5d
+		}
+		{
+			dependencies: ["777ACEF3DEF65916"]
+			id: "7945B2ABD523EBF4"
+			rewards: [{
+				id: "285F76C56DCBD54D"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "5166709EEB092CEF"
+				item: { count: 1, id: "yungscavebiomes:prickly_peach" }
+				type: "item"
+			}]
+			x: -0.938d
+			y: 3.0d
+		}
+		{
+			dependencies: ["777ACEF3DEF65916"]
+			id: "3D3FA2043F6FCAFC"
+			rewards: [{
+				id: "297133D467251A0D"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			tasks: [{
+				advancement: "yungscavebiomes:sandstorm_end"
+				criterion: ""
+				id: "18ED47689241E474"
+				type: "advancement"
+			}]
+			x: 0.562d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5242BF9F47925FFC"]
+			id: "30E4F15D413DAFE4"
+			rewards: [{
+				id: "189C522EA0D48AF1"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "7FC9DDF9A5039BDD"
+				item: { count: 1, id: "ancient_remnants:monolith_codex" }
+				type: "item"
+			}]
+			x: 2.062d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5242BF9F47925FFC"]
+			id: "3D758E265117D2B7"
+			rewards: [{
+				id: "108A40E4D8F2566E"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "4C79E22B06786164"
+				item: { count: 1, id: "horseman:copper_horn" }
+				type: "item"
+			}]
+			x: 3.562d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5242BF9F47925FFC"]
+			id: "1A7D18C1D4815970"
+			rewards: [{
+				id: "1470C8904665C3FE"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "7AE4535EA7A72479"
+				item: { count: 1, id: "boatload:large_oak_boat" }
+				type: "item"
+			}]
+			x: 5.062d
+			y: 1.5d
+		}
+	]
+}

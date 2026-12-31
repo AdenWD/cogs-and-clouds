@@ -1,0 +1,298 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ws_controls"
+	group: "7F608EB181590FA9"
+	icon: {
+		id: "aeroworks:control_desk"
+	}
+	id: "2ED6413B0B035CFA"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3FDFD56BDD3E4E42"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "6D014AC451BBF81B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3FDFD56BDD3E4E42"]
+			id: "6992A5FAD0E3F98E"
+			rewards: [{
+				id: "1D43E1AB173B603C"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "38C07421BDC2C8D8"
+				item: { count: 1, id: "aeroworks:control_stand" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6992A5FAD0E3F98E"]
+			id: "7E9F10E05FD66D87"
+			rewards: [{
+				id: "4D47F5DAF7FC3FA2"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "17F809C92D3F0408"
+				item: { count: 1, id: "aeroworks:control_desk" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6992A5FAD0E3F98E"]
+			id: "49395F3B62C007EA"
+			rewards: [{
+				id: "1208BD098DFF4FBE"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "639AC8EAFFA76040"
+				item: { count: 1, id: "aeroworks:lever_module" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["49395F3B62C007EA"]
+			id: "4C35975149852948"
+			rewards: [{
+				id: "4EA1829E13319CF3"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "117DA2E3F00EB8B6"
+				item: { count: 1, id: "aeroworks:throttle_quadrant_module" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["49395F3B62C007EA"]
+			id: "464F3BDB846589CB"
+			rewards: [{
+				id: "386F470209C62FA6"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "2C5840564421F523"
+				item: { count: 1, id: "aeroworks:yoke_module" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6992A5FAD0E3F98E"]
+			id: "77886268FAF0D8DE"
+			rewards: [{
+				id: "611EA8EC624CA0C0"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "4B4828D0E6B7A03C"
+				item: { count: 1, id: "aeroworks:joystick_module" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6992A5FAD0E3F98E"]
+			id: "12AA6B030D1D21B4"
+			rewards: [{
+				id: "6A7840F66D5B242C"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "125874251E5E7C97"
+				item: { count: 1, id: "aeroworks:pedal_module" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3FDFD56BDD3E4E42"]
+			id: "334128F10D8272FF"
+			rewards: [{
+				id: "4C2DE53FFB51BB72"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "66BA6710328A00CF"
+				item: { count: 1, id: "create_tweaked_controllers:tweaked_linked_controller" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3FDFD56BDD3E4E42"]
+			id: "5F5E0968B2C4F433"
+			rewards: [{
+				id: "48745965AADFE842"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "247919332DE9449F"
+				item: { count: 1, id: "compactflap:compact_flap_bearing" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5F5E0968B2C4F433"]
+			id: "179F465CA31A5548"
+			rewards: [{
+				id: "1A921818ADB21F99"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "50E751C19E6D52FD"
+				item: { count: 1, id: "compactflap:analog_compact_flap_bearing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5F5E0968B2C4F433"]
+			id: "1633D26EE0B3A638"
+			rewards: [{
+				id: "194BC09DA7EA8662"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "5DCF16DD2AF68412"
+				item: { count: 1, id: "compactflap:compact_swivel_flap" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3FDFD56BDD3E4E42"]
+			id: "1D26003002043958"
+			rewards: [{
+				id: "295CD618E8332310"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "7A197F6B95E0BA31"
+				item: { count: 1, id: "sable_kardanwelle:cardan_connector" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3FDFD56BDD3E4E42"]
+			id: "6BD036ADB985EA5E"
+			rewards: [{
+				id: "3CEB9FB99A34C66D"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "7BE1043233BAEDA7"
+				item: { count: 1, id: "create_aeronautics_throwable_rope_connector:throwable_rope_connector" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6BD036ADB985EA5E"]
+			id: "6A704E001FEED2FF"
+			rewards: [{
+				id: "1F895814FE024F51"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "13F88810D11E25B1"
+				item: { count: 1, id: "create_aeronautics_throwable_rope_connector:rope_connector_launcher" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6A704E001FEED2FF"]
+			id: "79B0548AB68357E9"
+			rewards: [{
+				id: "1660B495C4BFADB3"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "66ACA7BC0FA6DF84"
+				item: { count: 1, id: "create_aeronautics_throwable_rope_connector:mounted_rope_launcher" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3FDFD56BDD3E4E42"]
+			id: "301CD7DF14C2F6E9"
+			rewards: [{
+				id: "1AD4C5D6C6A939C0"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "3BD1A223EB9FBC6A"
+				item: { count: 1, id: "createornithopterglider:wing_mesh" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["301CD7DF14C2F6E9"]
+			id: "7A80E7FC1E8E4A80"
+			rewards: [{
+				id: "36263ECCDCB9F07F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "1D21494F67737B3B"
+				item: { count: 1, id: "createornithopterglider:ornithopterglider" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+	]
+}

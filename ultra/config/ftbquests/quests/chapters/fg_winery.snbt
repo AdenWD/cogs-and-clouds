@@ -1,0 +1,213 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fg_winery"
+	group: "24C2771116E58928"
+	icon: {
+		id: "create_winery:merlot"
+	}
+	id: "13609164BABF4527"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			id: "667A076CB3AEAD73"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "5C7D25EB3C32E312"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["667A076CB3AEAD73"]
+			id: "5734C8B95719DC44"
+			rewards: [{
+				id: "7476E0D1B8F06504"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				count: 4L
+				id: "4E588E651B0E546D"
+				item: { count: 1, id: "create_winery:red_grapes" }
+				type: "item"
+			}]
+			x: -2.625d
+			y: 1.5d
+		}
+		{
+			dependencies: ["667A076CB3AEAD73"]
+			id: "10B572B04BBE02F8"
+			rewards: [{
+				id: "1537F583D3C5169C"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				count: 4L
+				id: "1D528F06447D8B14"
+				item: { count: 1, id: "create_winery:white_grapes" }
+				type: "item"
+			}]
+			x: -0.375d
+			y: 1.5d
+		}
+		{
+			dependencies: ["667A076CB3AEAD73"]
+			id: "697447758DC3066F"
+			rewards: [{
+				id: "5AA29EEB97B1C46F"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "3BFAC8171E49F111"
+				item: { count: 1, id: "create_winery:wine_cellar" }
+				type: "item"
+			}]
+			x: 1.125d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5734C8B95719DC44"]
+			id: "1315AC66165D9CAA"
+			rewards: [{
+				id: "507AF1CEFA77453A"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "34B86103EF16A991"
+				item: { count: 1, id: "create_winery:red_grape_pomace" }
+				type: "item"
+			}]
+			x: -2.625d
+			y: 3.0d
+		}
+		{
+			dependencies: ["10B572B04BBE02F8"]
+			id: "544C831E8E80C856"
+			rewards: [{
+				id: "360FC725E16EEEAA"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "55346C95B22BF636"
+				item: { count: 1, id: "create_winery:white_grape_pomace" }
+				type: "item"
+			}]
+			x: -0.375d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1315AC66165D9CAA"]
+			id: "1A937398E53B211C"
+			rewards: [{
+				id: "2825565C8EA000BD"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "7CBE3ED87E3B718C"
+				item: { count: 1, id: "create_winery:grape_juice" }
+				type: "item"
+			}]
+			x: -3.375d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"1315AC66165D9CAA"
+				"697447758DC3066F"
+			]
+			id: "7A52525363D1A29A"
+			rewards: [{
+				id: "6810F0C1D8EA214D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "4C1C3096F2B9F750"
+				item: { count: 1, id: "create_winery:merlot" }
+				type: "item"
+			}]
+			x: -1.875d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"544C831E8E80C856"
+				"697447758DC3066F"
+			]
+			id: "6027EB2974793046"
+			rewards: [{
+				id: "7D682D3B2A2CCC62"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "2002A339B4C9A89E"
+				item: { count: 1, id: "create_winery:riesling" }
+				type: "item"
+			}]
+			x: -0.375d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6027EB2974793046"]
+			id: "63754DBAD5FCDA11"
+			rewards: [{
+				id: "6330B0A8E1A5025F"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "30269BAC20330A1C"
+				item: { count: 1, id: "create_winery:champaign" }
+				type: "item"
+			}]
+			x: -0.375d
+			y: 6.0d
+		}
+		{
+			dependencies: ["667A076CB3AEAD73"]
+			id: "5787D05CD63CA68A"
+			rewards: [{
+				id: "2B9C1913397458C1"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "2E175CBAEF697A14"
+				item: { count: 1, id: "create_winery:apple_must" }
+				type: "item"
+			}]
+			x: 2.625d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"5787D05CD63CA68A"
+				"697447758DC3066F"
+			]
+			id: "20D6314D69313129"
+			rewards: [{
+				id: "6D5C44BF0F1B42E3"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "1E3B33099E4B254B"
+				item: { count: 1, id: "create_winery:cider" }
+				type: "item"
+			}]
+			x: 2.625d
+			y: 3.0d
+		}
+	]
+}

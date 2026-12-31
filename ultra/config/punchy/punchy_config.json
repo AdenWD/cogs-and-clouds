@@ -144,7 +144,11 @@
     "starcatcher:willish",
     "starcatcher:willow_bream",
     "starcatcher:wintery_pike",
-    "starcatcher:yellowstone_fish"
+    "starcatcher:yellowstone_fish",
+    "thaumaturge:wand",
+    "thaumaturge:thaumometer",
+    "thaumaturge:grapple_gun",
+    "thaumaturge:pech_wand"
   ],
   "blacklistApplyDualHanded": {},
   "animationPackSelections": {},

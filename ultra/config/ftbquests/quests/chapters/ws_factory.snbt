@@ -1,0 +1,331 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ws_factory"
+	group: "7F608EB181590FA9"
+	icon: {
+		id: "dndesires:industrial_fan"
+	}
+	id: "551DAE1E2741A440"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6519E2C6C3FB5CB9"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "3A1CC5C5BE09AE8C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6519E2C6C3FB5CB9"]
+			id: "687E8BA458A79B3E"
+			rewards: [{
+				id: "17CBF8EADEE3BE40"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "1EFEFC56FC33441F"
+				item: { count: 1, id: "dndesires:cog_crank" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6519E2C6C3FB5CB9"]
+			id: "1DBC6EE4F50C2DA0"
+			rewards: [{
+				id: "426A44C9838BC87E"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "342E53CA7793089D"
+				item: { count: 1, id: "dndesires:splashing_sail" }
+				type: "item"
+			}]
+			x: -5.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1DBC6EE4F50C2DA0"]
+			id: "4AADA7268A1A585E"
+			rewards: [{
+				id: "6F43DC40E1CF68AA"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "49863FB5B41A1EB7"
+				item: { count: 1, id: "dndesires:blasting_sail" }
+				type: "item"
+			}]
+			x: -5.25d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4AADA7268A1A585E"]
+			id: "5ED798C2501F718E"
+			rewards: [{
+				id: "19CA54F8400F0908"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			tasks: [{
+				id: "18CDC5C697641BE6"
+				item: { count: 1, id: "dndesires:seething_sail" }
+				type: "item"
+			}]
+			x: -5.25d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6519E2C6C3FB5CB9"]
+			id: "190E90A00236BD64"
+			rewards: [{
+				id: "1EDCB230906045CA"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "1804876D1DEC3B41"
+				item: { count: 1, id: "dndesires:industrial_casing" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["190E90A00236BD64"]
+			id: "6ED30DB380512BE7"
+			rewards: [{
+				id: "12F1F2539EEFA1E7"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "10CC8775F1A83F72"
+				item: { count: 1, id: "dndesires:industrial_fan" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["190E90A00236BD64"]
+			id: "2DD2A98E2A9F1650"
+			rewards: [{
+				id: "410EC1EFB43542A2"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "4869073AD6277039"
+				item: { count: 1, id: "dndesires:hydraulic_press" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 3.0d
+		}
+		{
+			dependencies: ["687E8BA458A79B3E"]
+			id: "581EF013B9320F06"
+			rewards: [{
+				id: "737908957A653325"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "6D2FA42DDEE57629"
+				item: { count: 1, id: "dndesires:omni_gearbox" }
+				type: "item"
+			}]
+			x: -8.25d
+			y: 3.0d
+		}
+		{
+			dependencies: ["687E8BA458A79B3E"]
+			id: "368F31F80B038D08"
+			rewards: [{
+				id: "1CDC300A78E87786"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "601D8A47C596FEBE"
+				item: { count: 1, id: "dndesires:multimeter" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6519E2C6C3FB5CB9"]
+			id: "42AE4C81E43A55A3"
+			rewards: [{
+				id: "7BDEE1425ECFE24D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "2D3E22C6BFD6360D"
+				item: { count: 1, id: "dndesires:handheld_drill" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 1.5d
+		}
+		{
+			dependencies: ["42AE4C81E43A55A3"]
+			id: "477249A16E7CBD2C"
+			rewards: [{
+				id: "42C12C4D1CD7FB5E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "2271F98E76AA22CB"
+				item: { count: 1, id: "dndesires:handheld_saw" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6519E2C6C3FB5CB9"]
+			id: "51E423C90CB55774"
+			rewards: [{
+				id: "1E2DB9FE845A813D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "320BF1D0409EEE3F"
+				item: { count: 1, id: "dndesires:spud_sentry" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["190E90A00236BD64"]
+			id: "58806221407BDCB1"
+			rewards: [{
+				id: "11E7EB1B3505E1BF"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "43075D489D785AA3"
+				item: { count: 1, id: "dndesires:stirling_engine" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6519E2C6C3FB5CB9"]
+			id: "7649CFB006230219"
+			rewards: [{
+				id: "7834451AED9A9113"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "65F461B65618B785"
+				item: { count: 1, id: "createrailwaysnavigator:navigator" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7649CFB006230219"]
+			id: "1EE01CB3F3FAF7EB"
+			rewards: [{
+				id: "177F735B58C5D1DF"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "45658F3556D537B9"
+				item: { count: 1, id: "createrailwaysnavigator:advanced_display" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7649CFB006230219"]
+			id: "26401EC0B1B7D1E9"
+			rewards: [{
+				id: "2774932657EDABF7"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "1F759B4BAF537822"
+				item: { count: 1, id: "createrailwaysnavigator:train_station_clock" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6519E2C6C3FB5CB9"]
+			id: "1654057A4FCCBC37"
+			rewards: [{
+				id: "6BA93365DBFB5235"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "23BF10691748B438"
+				item: { count: 1, id: "mechanical_botany:mechanical_composter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1654057A4FCCBC37"]
+			id: "29601CCD23E70C07"
+			rewards: [{
+				id: "5A1E00924AD850B0"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				count: 8L
+				id: "4EDF5AEEA4D30B3E"
+				item: { count: 1, id: "mechanical_botany:compost" }
+				type: "item"
+			}]
+			x: 6.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1654057A4FCCBC37"]
+			id: "42B1D777977EE154"
+			rewards: [{
+				id: "39BB61537542D82A"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			tasks: [{
+				id: "599365AF8FE2B205"
+				item: { count: 1, id: "mechanical_botany:mechanical_insolator" }
+				type: "item"
+			}]
+			x: 8.25d
+			y: 3.0d
+		}
+	]
+}

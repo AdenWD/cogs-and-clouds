@@ -198,7 +198,7 @@
  {
   "dst": "_files/4e1b5843b4-MetalUpscaler-neoforge-0.5.0_mc1.21.1.jar",
   "variant": "Ultra",
-  "src": "mods/MetalUpscaler-neoforge-0.5.0+mc1.21.1.jar",
+  "src": "mods/MetalUpscaler-neoforge-0.5.0+mc1.21.1.jar.disabled",
   "sha256": "30168fb9ca7b303504c1b61fbf84a16648cfed6896f76144c46e46ad0bf0564e",
   "size": 35218210
  },

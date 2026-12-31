@@ -1,0 +1,513 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fg_dinos"
+	group: "24C2771116E58928"
+	icon: {
+		id: "ec_ad:guidebook"
+	}
+	id: "64AC7AB052BC64DB"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3AD92AC5F78EDDD0"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "7810073E19C36226"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3AD92AC5F78EDDD0"]
+			id: "108947EB30C26A8F"
+			rewards: [{
+				id: "406242AF060450DD"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "3C2C8F15B18E3CE9"
+				item: { count: 1, id: "ec_ad:guidebook" }
+				type: "item"
+			}]
+			x: -4.875d
+			y: 1.5d
+		}
+		{
+			dependencies: ["108947EB30C26A8F"]
+			id: "54A8FA6375181785"
+			rewards: [{
+				id: "25572C2B6A57E74B"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				advancement: "ec_ad:root"
+				criterion: ""
+				id: "329A3BDD4E93D5B5"
+				type: "advancement"
+			}]
+			x: -4.875d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3AD92AC5F78EDDD0"]
+			id: "69335ED29C01B3A9"
+			rewards: [{
+				id: "14C499E8A5B0C1C1"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				count: 4L
+				id: "7FE8069DED716B9D"
+				item: { count: 1, id: "ec_ad:amber" }
+				type: "item"
+			}]
+			x: 4.875d
+			y: 1.5d
+		}
+		{
+			dependencies: ["54A8FA6375181785"]
+			id: "7DE39E61E97780FC"
+			rewards: [{
+				id: "330A8E24A9456349"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				advancement: "ec_ad:spot_lushsaur"
+				criterion: ""
+				id: "1D4D25E5CEF46CA2"
+				type: "advancement"
+			}]
+			x: -12.375d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7DE39E61E97780FC"]
+			id: "601B775480EE675A"
+			rewards: [{
+				id: "239EAA7A2CDEA752"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "ec_ad:tame_lushsaur"
+				criterion: ""
+				id: "38FB668CAA5569F1"
+				type: "advancement"
+			}]
+			x: -13.125d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7DE39E61E97780FC"]
+			id: "5E15C787043A0523"
+			rewards: [{
+				id: "3F930AB2CCC26119"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "2597DFA5852E6736"
+				item: { count: 1, id: "ec_ad:lush_core" }
+				type: "item"
+			}]
+			x: -11.625d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5E15C787043A0523"]
+			id: "72095E8F6A285AE9"
+			rewards: [{
+				id: "1231ED5E7B6A017B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "34092F5096166193"
+				item: { count: 1, id: "ec_ad:lush_mace" }
+				type: "item"
+			}]
+			x: -11.625d
+			y: 7.5d
+		}
+		{
+			dependencies: ["54A8FA6375181785"]
+			id: "5D94783CA3947111"
+			rewards: [{
+				id: "2534659D092769BF"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				advancement: "ec_ad:spot_therimoss"
+				criterion: ""
+				id: "23FEE360DC558B89"
+				type: "advancement"
+			}]
+			x: -9.375d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5D94783CA3947111"]
+			id: "16FB7E7B67E44062"
+			rewards: [{
+				id: "1D059A947E7E6396"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "ec_ad:tame_therimoss"
+				criterion: ""
+				id: "7D079F98D28871A6"
+				type: "advancement"
+			}]
+			x: -10.125d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5D94783CA3947111"]
+			id: "4E9F45FCF177D237"
+			rewards: [{
+				id: "357E36C0A1B14E9A"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "2A2AC228A8E25F37"
+				item: { count: 1, id: "ec_ad:mossy_claw" }
+				type: "item"
+			}]
+			x: -8.625d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4E9F45FCF177D237"]
+			id: "46CE1935A1C80650"
+			rewards: [{
+				id: "2161EA195A091293"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "548A76517BDB5104"
+				item: { count: 1, id: "ec_ad:theri_claw_iron" }
+				type: "item"
+			}]
+			x: -8.625d
+			y: 7.5d
+		}
+		{
+			dependencies: ["54A8FA6375181785"]
+			id: "2C2CD0A076E017F9"
+			rewards: [{
+				id: "1A018ED16BC72F65"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				advancement: "ec_ad:spot_coralosaur"
+				criterion: ""
+				id: "221458F571D79F14"
+				type: "advancement"
+			}]
+			x: -6.375d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2C2CD0A076E017F9"]
+			id: "2878C859FBD93FB3"
+			rewards: [{
+				id: "576C33030806725F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "ec_ad:tame_coralosaur"
+				criterion: ""
+				id: "68B52C389522DD48"
+				type: "advancement"
+			}]
+			x: -7.125d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2C2CD0A076E017F9"]
+			id: "69722631E743561B"
+			rewards: [{
+				id: "5806EF140F9F488B"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "290FBFFC2EA6224A"
+				item: { count: 1, id: "ec_ad:coral_rib" }
+				type: "item"
+			}]
+			x: -5.625d
+			y: 6.0d
+		}
+		{
+			dependencies: ["69722631E743561B"]
+			id: "5A3C78557B9E8DA0"
+			rewards: [{
+				id: "22128CEA69001D38"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "185D744054255088"
+				item: { count: 1, id: "ec_ad:coralosaur_helmet" }
+				type: "item"
+			}]
+			x: -5.625d
+			y: 7.5d
+		}
+		{
+			dependencies: ["54A8FA6375181785"]
+			id: "231ED9351893E969"
+			rewards: [{
+				id: "179164ADE94F3555"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				advancement: "ec_ad:spot_obsidiceratops"
+				criterion: ""
+				id: "6C7F131884BFB68C"
+				type: "advancement"
+			}]
+			x: -3.375d
+			y: 4.5d
+		}
+		{
+			dependencies: ["231ED9351893E969"]
+			id: "1F88EA56E856E20A"
+			rewards: [{
+				id: "437B7FC09A62B49F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "ec_ad:tame_obsidiceratops"
+				criterion: ""
+				id: "7825CA7A7238D5B8"
+				type: "advancement"
+			}]
+			x: -4.125d
+			y: 6.0d
+		}
+		{
+			dependencies: ["231ED9351893E969"]
+			id: "15BF7BD113E36EEB"
+			rewards: [{
+				id: "2B64CD468666D53E"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "35C135F9005B99FB"
+				item: { count: 1, id: "ec_ad:obsidian_horn" }
+				type: "item"
+			}]
+			x: -2.625d
+			y: 6.0d
+		}
+		{
+			dependencies: ["15BF7BD113E36EEB"]
+			id: "585D91D4A91306DC"
+			rewards: [{
+				id: "5524C52D668B97A7"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "3062F7DBFD9AD615"
+				item: { count: 1, id: "ec_ad:scorching_horn" }
+				type: "item"
+			}]
+			x: -2.625d
+			y: 7.5d
+		}
+		{
+			dependencies: ["54A8FA6375181785"]
+			id: "6B846BC1202FE095"
+			rewards: [{
+				id: "31A67AB6EE04B672"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				advancement: "ec_ad:spot_chorusoatl"
+				criterion: ""
+				id: "66DF29E309B43DD1"
+				type: "advancement"
+			}]
+			x: -0.375d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6B846BC1202FE095"]
+			id: "2014380FD47E1A68"
+			rewards: [{
+				id: "2D27F8B461F0CAE5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "ec_ad:tame_chorusoatl"
+				criterion: ""
+				id: "4EEA3AC048F6BE58"
+				type: "advancement"
+			}]
+			x: -1.125d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6B846BC1202FE095"]
+			id: "2BCE24144DE65398"
+			rewards: [{
+				id: "2D8C2F47EFD19E19"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "2BF335B4D14057A3"
+				item: { count: 1, id: "ec_ad:chorus_fossil" }
+				type: "item"
+			}]
+			x: 0.375d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2BCE24144DE65398"]
+			id: "50B9D6DF55007404"
+			rewards: [{
+				id: "103AD1E25729C93B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "36E8CCAE85107932"
+				item: { count: 1, id: "ec_ad:chorus_scythe" }
+				type: "item"
+			}]
+			x: 0.375d
+			y: 7.5d
+		}
+		{
+			dependencies: ["54A8FA6375181785"]
+			id: "319803097222A299"
+			rewards: [{
+				id: "293D09ED5D342AFA"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				advancement: "ec_ad:spot_sculkraptor"
+				criterion: ""
+				id: "1117D66498F13E9F"
+				type: "advancement"
+			}]
+			x: 2.625d
+			y: 4.5d
+		}
+		{
+			dependencies: ["319803097222A299"]
+			id: "22FEA54CC78C7424"
+			rewards: [{
+				id: "46A1257702B2F88E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "ec_ad:tame_sculkraptor"
+				criterion: ""
+				id: "2294AD6B9D11392C"
+				type: "advancement"
+			}]
+			x: 1.875d
+			y: 6.0d
+		}
+		{
+			dependencies: ["319803097222A299"]
+			id: "2407AF55ADD6003D"
+			rewards: [{
+				id: "1B64D6729A81D25D"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "47A30C46DB41EF40"
+				item: { count: 1, id: "ec_ad:raptor_talon" }
+				type: "item"
+			}]
+			x: 3.375d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2407AF55ADD6003D"]
+			id: "5367DEBC9D535DFB"
+			rewards: [{
+				id: "3DED35425AB5C73A"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "16904AD065A83BBA"
+				item: { count: 1, id: "ec_ad:rib_bow" }
+				type: "item"
+			}]
+			x: 3.375d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"601B775480EE675A"
+				"16FB7E7B67E44062"
+				"1F88EA56E856E20A"
+				"2014380FD47E1A68"
+				"22FEA54CC78C7424"
+			]
+			id: "74EBED4A1DC1872F"
+			rewards: [{
+				id: "329CE6B597C0C076"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "ec_ad:kill_sculksaur"
+				criterion: ""
+				id: "39990E0459773D9D"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["74EBED4A1DC1872F"]
+			id: "1CACEB1DA5E94C07"
+			rewards: [{
+				id: "25CEE41CF8C0A085"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "19BE8BB677A4FC49"
+				item: { count: 1, id: "ec_ad:sculk_bow" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.5d
+		}
+	]
+}

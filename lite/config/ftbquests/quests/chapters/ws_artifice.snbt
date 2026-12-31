@@ -1,0 +1,361 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ws_artifice"
+	group: "7F608EB181590FA9"
+	icon: {
+		id: "irons_artifice:flintlock"
+	}
+	id: "5654737C8452AA67"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5EDA43303D9CC55E"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "515DE17B09094AD1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5EDA43303D9CC55E"]
+			id: "1588725021DD8637"
+			rewards: [{
+				id: "6E1B328E8063D40C"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				count: 8L
+				id: "1FC7B58BC78DFB44"
+				item: { count: 1, id: "irons_artifice:blackpowder" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1588725021DD8637"]
+			id: "54057F2A11828E62"
+			rewards: [{
+				id: "67EB6B92CE4A5B16"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				count: 16L
+				id: "51118410C3D0ED6C"
+				item: { count: 1, id: "irons_artifice:bullet" }
+				type: "item"
+			}]
+			x: -2.531d
+			y: 3.0d
+		}
+		{
+			dependencies: ["54057F2A11828E62"]
+			id: "2057B8CD852F5CEF"
+			rewards: [{
+				id: "3A4FD1F2CA7C62E8"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "34B7EC79B8DED7A3"
+				item: { count: 1, id: "irons_artifice:flintlock" }
+				type: "item"
+			}]
+			x: -4.031d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2057B8CD852F5CEF"]
+			id: "37BB62BB18D8B0FD"
+			rewards: [{
+				id: "25FE673B73D37B08"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				advancement: "irons_artifice:arms"
+				criterion: ""
+				id: "1366E0E31C62F604"
+				type: "advancement"
+			}]
+			x: -4.031d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1588725021DD8637"]
+			id: "17DC93D6F8D314FF"
+			rewards: [{
+				id: "246560DB10C03E86"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "1D270C964BDC607B"
+				item: { count: 1, id: "irons_artifice:simple_mechanical_components" }
+				type: "item"
+			}]
+			x: 2.531d
+			y: 3.0d
+		}
+		{
+			dependencies: ["17DC93D6F8D314FF"]
+			id: "6971C8593D6F2961"
+			rewards: [{
+				id: "3FA0B70FE16AEE91"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "19F678244ABE7ED3"
+				item: { count: 1, id: "irons_artifice:blunderbuss" }
+				type: "item"
+			}]
+			x: 0.469d
+			y: 4.5d
+		}
+		{
+			dependencies: ["17DC93D6F8D314FF"]
+			id: "45ADE52D55EA44EA"
+			rewards: [{
+				id: "128C206A0EF022E8"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "7281FE6040E2EC51"
+				item: { count: 1, id: "irons_artifice:musket" }
+				type: "item"
+			}]
+			x: 1.969d
+			y: 4.5d
+		}
+		{
+			dependencies: ["54057F2A11828E62"]
+			id: "122733952105CBE1"
+			rewards: [{
+				id: "72F93F9A8D9F10D0"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "737A91005E378924"
+				item: { count: 1, id: "irons_artifice:bullet_box" }
+				type: "item"
+			}]
+			x: -1.031d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"37BB62BB18D8B0FD"
+				"17DC93D6F8D314FF"
+			]
+			id: "2AA4DE85C4233834"
+			rewards: [{
+				id: "78B0492EC4298F23"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				advancement: "irons_artifice:artifice"
+				criterion: ""
+				id: "5204836AE6729D86"
+				type: "advancement"
+			}]
+			x: -4.031d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2AA4DE85C4233834"]
+			id: "1A3BD92DC29B41BF"
+			rewards: [{
+				id: "28F932272787BAF4"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "7B35FE42B2D7AE90"
+				item: { count: 1, id: "irons_artifice:scope_attachment_modifier" }
+				type: "item"
+			}]
+			x: -5.531d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2AA4DE85C4233834"]
+			id: "2E84A4F16335BA59"
+			rewards: [{
+				id: "6A5AB0374858D959"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "68741843DB53A474"
+				item: { count: 1, id: "irons_artifice:bayonet_attachment_modifier" }
+				type: "item"
+			}]
+			x: -4.031d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2AA4DE85C4233834"]
+			id: "3D86FDA6BC17746B"
+			rewards: [{
+				id: "4ED5AFCAFA42B431"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			tasks: [{
+				advancement: "irons_artifice:fully_loaded"
+				criterion: ""
+				id: "19EAD9B1960BD7D2"
+				type: "advancement"
+			}]
+			x: -2.531d
+			y: 9.0d
+		}
+		{
+			dependencies: ["17DC93D6F8D314FF"]
+			id: "6F55CC1A6671B5B6"
+			rewards: [{
+				id: "2AA51812B85E373C"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "2BCDEEF79187FED5"
+				item: { count: 1, id: "irons_artifice:mechanical_components" }
+				type: "item"
+			}]
+			x: 4.594d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6F55CC1A6671B5B6"]
+			id: "71D647A391C89AF5"
+			rewards: [{
+				id: "11AEA2FB3C02AF71"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "53272CF60EC3E1FC"
+				item: { count: 1, id: "irons_artifice:six_shooter" }
+				type: "item"
+			}]
+			x: 3.469d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6F55CC1A6671B5B6"]
+			id: "18F27C0827A91988"
+			rewards: [{
+				id: "370548DFFBA4B40D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "7E8BDB4B6442C94F"
+				item: { count: 1, id: "irons_artifice:clockwork_components" }
+				type: "item"
+			}]
+			x: 5.719d
+			y: 6.0d
+		}
+		{
+			dependencies: ["18F27C0827A91988"]
+			id: "4B35E2BF45EBEA7D"
+			rewards: [{
+				id: "18BB24C8E71DCAE2"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			tasks: [{
+				id: "727FB4AB7B145A01"
+				item: { count: 1, id: "irons_artifice:arquebus" }
+				type: "item"
+			}]
+			x: 4.969d
+			y: 7.5d
+		}
+		{
+			dependencies: ["18F27C0827A91988"]
+			id: "69F1D79C72330294"
+			rewards: [{
+				id: "297EB3484BF33650"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "288481F1C3799D16"
+				item: { count: 1, id: "irons_artifice:clockwork_rifle" }
+				type: "item"
+			}]
+			x: 6.469d
+			y: 7.5d
+		}
+		{
+			dependencies: ["71D647A391C89AF5"]
+			id: "1CD84578730371D8"
+			rewards: [{
+				id: "1A3BFE77380074F8"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "6F7BDE249FFD7025"
+				item: { count: 1, id: "irons_artifice:cowboy_hat" }
+				type: "item"
+			}]
+			x: 3.469d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1A3BD92DC29B41BF"]
+			id: "4E4563ED6662EE8B"
+			rewards: [{
+				id: "3C17E92AB64EE9FB"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "irons_artifice:professionals_have_standards"
+				criterion: ""
+				id: "1B001650ACAAFA1F"
+				type: "advancement"
+			}]
+			x: -5.531d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"4B35E2BF45EBEA7D"
+				"69F1D79C72330294"
+			]
+			id: "420DF3B78E7513A0"
+			rewards: [{
+				id: "5ECA903185C2F737"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "irons_artifice:the_whole_arsenal"
+				criterion: ""
+				id: "519242C0C41EE7EF"
+				type: "advancement"
+			}]
+			x: 4.969d
+			y: 9.0d
+		}
+	]
+}

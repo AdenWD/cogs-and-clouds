@@ -1,0 +1,247 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ws_arcon"
+	group: "7F608EB181590FA9"
+	icon: {
+		id: "arcon:armor_steel_plate"
+	}
+	id: "1D6DA0EA7EEAFBA5"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6974F5AB11554EBD"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "6DDA91F7428B0121"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6974F5AB11554EBD"]
+			id: "385AC65E4944F6A0"
+			rewards: [{
+				id: "220FA4E64FCE5AA0"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				count: 4L
+				id: "7D494925779D3754"
+				item: { count: 1, id: "arcon:refractory_brick" }
+				type: "item"
+			}]
+			x: -2.062d
+			y: 1.5d
+		}
+		{
+			dependencies: ["385AC65E4944F6A0"]
+			id: "64750913814D6FE4"
+			rewards: [{
+				id: "2D695C90CC15C44F"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "239620CB4D273E6D"
+				item: { count: 1, id: "arcon:refractory_lining" }
+				type: "item"
+			}]
+			x: -2.062d
+			y: 3.0d
+		}
+		{
+			dependencies: ["64750913814D6FE4"]
+			id: "55C1A94151D8E360"
+			rewards: [{
+				id: "3E23AF1A84FE5671"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			tasks: [{
+				id: "5EB96D8D76094B9B"
+				item: { count: 1, id: "arcon:furnace_multiblock" }
+				type: "item"
+			}]
+			x: -2.062d
+			y: 4.5d
+		}
+		{
+			dependencies: ["55C1A94151D8E360"]
+			id: "16E6FDEE1D5580E1"
+			rewards: [{
+				id: "626DD86E982B5D01"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				count: 8L
+				id: "7C9A663E20464611"
+				item: { count: 1, id: "arcon:coke" }
+				type: "item"
+			}]
+			x: -2.062d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6974F5AB11554EBD"]
+			id: "2545625A95257A1A"
+			rewards: [{
+				id: "102CDA27E36FE3EC"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				count: 4L
+				id: "18597227BEA21AC0"
+				item: { count: 1, id: "arcon:raw_chromium" }
+				type: "item"
+			}]
+			x: 0.562d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6974F5AB11554EBD"]
+			id: "2654B4E546BDA3BC"
+			rewards: [{
+				id: "5EB52D9F232095BE"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				count: 4L
+				id: "32203AA58DB72D1F"
+				item: { count: 1, id: "arcon:raw_manganese" }
+				type: "item"
+			}]
+			x: 2.062d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"16E6FDEE1D5580E1"
+				"2545625A95257A1A"
+			]
+			id: "460A54545813AF10"
+			rewards: [{
+				id: "5DEA0E02D00E07FB"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "619D8624BA5B983B"
+				item: { count: 1, id: "arcon:ferrochrome" }
+				type: "item"
+			}]
+			x: -3.188d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"16E6FDEE1D5580E1"
+				"2654B4E546BDA3BC"
+			]
+			id: "68D97421382A5912"
+			rewards: [{
+				id: "5EB7160A394291BF"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "3C1186AC6601710E"
+				item: { count: 1, id: "arcon:ferromanganese" }
+				type: "item"
+			}]
+			x: -0.938d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"460A54545813AF10"
+				"68D97421382A5912"
+			]
+			id: "1CF72B3742A760F6"
+			rewards: [{
+				id: "3880A95DCDB05788"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			tasks: [{
+				id: "768AA286143D3AE9"
+				item: { count: 1, id: "arcon:armor_steel_ingot" }
+				type: "item"
+			}]
+			x: -3.188d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1CF72B3742A760F6"]
+			id: "291802880727B07E"
+			rewards: [{
+				id: "249834D0DBAA0F87"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			tasks: [{
+				id: "1B0ABBDE2B4D5ABF"
+				item: { count: 1, id: "arcon:armor_steel_plate" }
+				type: "item"
+			}]
+			x: -3.188d
+			y: 10.5d
+		}
+		{
+			dependencies: ["291802880727B07E"]
+			id: "339C1AE2BE9A82D3"
+			rewards: [{
+				id: "20A1F93035727445"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "21A4D0037C53DA98"
+				item: { count: 1, id: "arcon:boron_composite_armor_plate" }
+				type: "item"
+			}]
+			x: -3.938d
+			y: 12.0d
+		}
+		{
+			dependencies: ["291802880727B07E"]
+			id: "6005B66F354AEB04"
+			rewards: [{
+				id: "12B9D3CF3F6CEE9F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "46511C51C4336C32"
+				item: { count: 1, id: "arcon:cermet_armor_plate" }
+				type: "item"
+			}]
+			x: -2.438d
+			y: 12.0d
+		}
+		{
+			dependencies: ["339C1AE2BE9A82D3"]
+			id: "5EC6443E592C5A63"
+			rewards: [{
+				id: "36B033D1D6A50909"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "11F2DB28E77BB7AF"
+				item: { count: 1, id: "arcon:cvc_helmet" }
+				type: "item"
+			}]
+			x: -3.938d
+			y: 13.5d
+		}
+	]
+}
