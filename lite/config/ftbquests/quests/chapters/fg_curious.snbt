@@ -4,7 +4,7 @@
 	filename: "fg_curious"
 	group: "24C2771116E58928"
 	icon: {
-		id: "fieldguide:field_guide"
+		id: "minecraft:spyglass"
 	}
 	id: "67EEB11027DEF7CA"
 	images: [ ]
@@ -32,7 +32,7 @@
 			}]
 			tasks: [{
 				id: "6E9D4BB28A96912F"
-				item: { count: 1, id: "fieldguide:field_guide" }
+				item: { count: 1, id: "minecraft:spyglass" }
 				type: "item"
 			}]
 			x: -5.062d
@@ -64,9 +64,10 @@
 				xp_levels: 2
 			}]
 			tasks: [{
+				advancement: "fieldguide:quick_review"
+				criterion: ""
 				id: "4681945AD31B6969"
-				item: { count: 1, id: "fieldguide:lens" }
-				type: "item"
+				type: "advancement"
 			}]
 			x: -3.938d
 			y: 3.0d

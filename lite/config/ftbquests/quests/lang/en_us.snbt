@@ -2520,15 +2520,16 @@
 	]
 	quest.5242BF9F47925FFC.title: "The Naturalist"
 	quest.7D86C34E9E3F2809.quest_desc: [
-		"Scan the creatures and blocks you meet to fill it in."
+		"Look at creatures and plants through a spyglass to scan them into your Field Guide. The guide opens with its own key, listed under Controls."
 	]
 	quest.3D1573AD6D9B5307.quest_desc: [
 		"Scan something new."
 	]
 	quest.3D1573AD6D9B5307.title: "First Discovery"
 	quest.49CAAEBBB32834B3.quest_desc: [
-		"Scans while you hold it up or wear it."
+		"Scan a creature, then defeat it."
 	]
+	quest.49CAAEBBB32834B3.title: "Quick Review"
 	quest.7C9BFE269EADEC69.quest_desc: [
 		"Complete the animals category."
 	]

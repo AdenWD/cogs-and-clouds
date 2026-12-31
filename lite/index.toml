@@ -119,7 +119,7 @@ hash = "48d914e4d97647cb8ac562c24b3b00358febf2d4cc25fa0378eee52212542463"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "6520eb23101ab4716895e919d372b2785b20d9c9a4dc4310c23c165e5bbc56a3"
+hash = "d6aadbaf37e54a20faa6fc77ac1fdfe1f88db5bc5393155c783710f1a0fc74ae"
 
 [[files]]
 file = "config/alterna-client.toml"
@@ -1181,7 +1181,7 @@ hash = "7418e721d975b428b5a3dd6cd374507feb105637b3dc489e9ef6d9ccd40043ac"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fg_curious.snbt"
-hash = "413fa6cbbce1beb21afdf93fda5306d4c6e80d613c3edb524d77b0e185528d7e"
+hash = "f86125c5701f27a3becbad78652c415003114ab5279054f0bf136e4aebf4ef54"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fg_dinos.snbt"
@@ -1325,7 +1325,7 @@ hash = "ae5c48e6bc5c421dcd959e43ec3b766d52808a433bae081c3a6436d15f5b4df2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8202c0e82c60caefafe8809e35a8b247efa10a48106172bd3170f69cbf77e9be"
+hash = "249d01fe9cc96590ded545f09d0b93b6d40cb451a80fafd6abbb43988675f62a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
@@ -1930,7 +1930,7 @@ hash = "21091da0f17ba129f9631c6693ad6ecd54328ec7fb23da21de5c542c9fb1b867"
 
 [[files]]
 file = "config/paxi/datapacks/zz_cogs_dinos.zip"
-hash = "43f285a23091d14a0686809168135eb9d8bef4dc1a497fc87d120ccc03f0c48a"
+hash = "1b1a166373cfe837bc075cf92c689d221f9c48a22ffbcadc4b8727bb39246dbd"
 
 [[files]]
 file = "config/paxi/datapacks/zz_cogs_recipes.zip"
@@ -2789,7 +2789,7 @@ hash = "09b20b9523d5a4906d782f355348e45af3c901d21729ff8d4fdc316537aafbf2"
 
 [[files]]
 file = "kubejs/server_scripts/cogs_dino_spawns.js"
-hash = "355b7edc84f5e5e11871d451a58fa624f8908b76a5bcbcfb8d323e5d5488d8f7"
+hash = "a7dea121c2b035f4efb1d827cd7b4e0483249fee2f1c87cf1767e12b5bc545f5"
 
 [[files]]
 file = "kubejs/server_scripts/cogs_dragon_balance.js"
